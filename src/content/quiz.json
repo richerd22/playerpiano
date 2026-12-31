@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What makes a classic player piano go?",
+  "options": [
+   "A spring",
+   "Your feet",
+   "A wall socket",
+   "A weight"
+  ],
+  "answer": 1,
+  "why": "You pump two pedals.",
+  "section": "air"
+ },
+ {
+  "q": "What was the first Pianola?",
+  "options": [
+   "A piano",
+   "An organ",
+   "A cabinet you pushed up to a piano",
+   "A music box"
+  ],
+  "answer": 2,
+  "why": "It had felt-tipped wooden fingers.",
+  "section": "pianola"
+ },
+ {
+  "q": "What did the makers agree on in Buffalo in 1908?",
+  "options": [
+   "A price",
+   "A roll size",
+   "A song list",
+   "A logo"
+  ],
+  "answer": 1,
+  "why": "Eighty-eight notes, 11¼ inches wide.",
+  "section": "rolls"
+ },
+ {
+  "q": "Why did White-Smith lose in 1908?",
+  "options": [
+   "It sued too late",
+   "The songs were old",
+   "People can't read a piano roll",
+   "Apollo had permission"
+  ],
+  "answer": 2,
+  "why": "So it wasn't a copy, the court said.",
+  "section": "court"
+ },
+ {
+  "q": "What fee did Congress set in 1909?",
+  "options": [
+   "1 cent",
+   "2 cents",
+   "5 cents",
+   "10 cents"
+  ],
+  "answer": 1,
+  "why": "It stayed there for 69 years.",
+  "section": "court"
+ },
+ {
+  "q": "What does a reproducing piano add?",
+  "options": [
+   "Color",
+   "Lyrics",
+   "Loudness",
+   "Drums"
+  ],
+  "answer": 2,
+  "why": "It copies the pianist's touch.",
+  "section": "ghosts"
+ },
+ {
+  "q": "Who really played many rolls sold as Art Tatum's?",
+  "options": [
+   "J. Lawrence Cook",
+   "Fats Waller",
+   "Edwin Votey",
+   "Eubie Blake"
+  ],
+  "answer": 0,
+  "why": "He could imitate anyone.",
+  "section": "rolls"
+ },
+ {
+  "q": "What was the best year for player pianos in the US?",
+  "options": [
+   "1899",
+   "1909",
+   "1923",
+   "1935"
+  ],
+  "answer": 2,
+  "why": "About 200,000 sold.",
+  "section": "boom"
+ },
+ {
+  "q": "How did Conlon Nancarrow write his studies?",
+  "options": [
+   "On a computer",
+   "By punching rolls by hand",
+   "By dictation",
+   "On tape"
+  ],
+  "answer": 1,
+  "why": "It took him decades.",
+  "section": "nancarrow"
+ },
+ {
+  "q": "When did QRS stop mass-producing rolls?",
+  "options": [
+   "1932",
+   "1966",
+   "1987",
+   "2008"
+  ],
+  "answer": 3,
+  "why": "At noon on New Year's Eve.",
+  "section": "last"
+ }
+]

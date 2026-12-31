@@ -1,0 +1,124 @@
+{
+ "title": "The Player Piano: how it works, and how it ended up in your software",
+ "description": "An independent, cited guide to the player piano: how a roll of punched paper plays a piano, the Pianola craze, reproducing pianos, the Supreme Court case behind songwriters' royalties, Conlon Nancarrow, and the last piano roll.",
+ "faq": [
+  {
+   "q": "How does a player piano work?",
+   "a": "By suction. Pedals pull air out of the machine. A hole in the paper roll lets a puff back in, which trips a valve, collapses a small bellows and pulls down a key."
+  },
+  {
+   "q": "Who invented the player piano?",
+   "a": "Edwin Votey built the first successful one in Detroit in 1895. Others had tried before him."
+  },
+  {
+   "q": "What is the difference between a pianola and a player piano?",
+   "a": "Pianola was Aeolian's brand, first for a cabinet you pushed up to a piano. A player piano has the works built in. People came to use the words interchangeably."
+  },
+  {
+   "q": "Is a player piano electric?",
+   "a": "The classic home model isn't. You pump it with your feet. Coin-operated ones were electric."
+  },
+  {
+   "q": "When were player pianos popular?",
+   "a": "From about 1900 to the late 1920s. The best year was 1923."
+  },
+  {
+   "q": "Why did player pianos go out of style?",
+   "a": "Radio, better record players and fashion. Sales had fallen 81 percent before the crash of 1929 could affect them."
+  },
+  {
+   "q": "What is a reproducing piano?",
+   "a": "A player piano that also copies how loudly the pianist played."
+  },
+  {
+   "q": "Did famous pianists record piano rolls?",
+   "a": "Yes: Rachmaninoff, Gershwin, Debussy, Grieg, Mahler, Joplin, Fats Waller and many more."
+  }
+ ],
+ "titles": {
+  "pianola": "Who invented the player piano? The Pianola and Edwin Votey",
+  "air": "How does a player piano work? Air, paper and a bar of holes",
+  "rolls": "Piano rolls: how they were made, and who really played them",
+  "ghosts": "Reproducing pianos: hear Gershwin, Rachmaninoff and Debussy",
+  "boom": "How popular were player pianos? Sales by year",
+  "court": "White-Smith v. Apollo: the piano roll case, explained",
+  "nickel": "Nickelodeon pianos, orchestrions and the Link Trainer",
+  "crash": "Why did player pianos disappear?",
+  "nancarrow": "Conlon Nancarrow and the player piano studies",
+  "midi": "Why music software has a piano roll",
+  "last": "Are piano rolls still made? QRS and the last roll",
+  "odd": "Player piano facts: the Arctic, Mark Twain and a CD changer for paper"
+ },
+ "noticed": [
+  [
+   "The keys were moving and nobody was there",
+   "/air/#how-does-a-player-piano-work"
+  ],
+  [
+   "My grandmother's piano has pedals and a sliding door",
+   "/crash/#what-happened-to-all-the-player-pianos"
+  ],
+  [
+   "A box of paper rolls in the attic",
+   "/rolls/#how-were-piano-rolls-made"
+  ],
+  [
+   "The words are printed up the side",
+   "/rolls/#what-were-word-rolls"
+  ],
+  [
+   "My music app has something called a piano roll",
+   "/midi/#why-is-it-called-a-piano-roll-in-music-software"
+  ],
+  [
+   "The piano in the hotel lobby plays by itself",
+   "/midi/#do-they-still-make-player-pianos"
+  ],
+  [
+   "It sounded like Gershwin was in the room",
+   "/ghosts/#who-recorded-piano-rolls"
+  ],
+  [
+   "Nobody could play that by hand",
+   "/nancarrow/#what-does-the-music-sound-like"
+  ],
+  [
+   "Anyone can record a cover of any song",
+   "/court/#what-changed-in-1909"
+  ],
+  [
+   "There were drums inside the piano",
+   "/nickel/#what-was-a-nickelodeon-piano"
+  ],
+  [
+   "It says Pianola on the front",
+   "/pianola/#what-was-a-pianola"
+  ],
+  [
+   "The roll says Fats Waller. Is it him?",
+   "/rolls/#who-was-j-lawrence-cook"
+  ],
+  [
+   "The screen went solid black with notes",
+   "/midi/#what-is-black-midi"
+  ]
+ ],
+ "aliases": {
+  "how-does-a-player-piano-work": "mechanism pneumatic bellows suction self playing piano",
+  "what-is-the-tracker-bar": "brass bar holes tracking",
+  "who-invented-the-player-piano": "inventor votey",
+  "what-were-word-rolls": "lyrics karaoke sing along",
+  "why-did-piano-rolls-get-standardized": "65 88 note size width format buffalo",
+  "what-changed-in-1909": "compulsory license copyright act mechanical royalty cover songs",
+  "what-is-black-midi": "black midi",
+  "are-piano-rolls-still-made": "buy new rolls qrs last roll",
+  "can-you-hear-old-piano-rolls-online": "listen scan stanford download midi",
+  "what-happened-to-all-the-player-pianos": "worth value old upright gutted sliding door",
+  "who-recorded-piano-rolls": "gershwin rachmaninoff debussy joplin grieg mahler",
+  "what-was-a-nickelodeon-piano": "coin operated saloon orchestrion",
+  "did-the-1929-crash-kill-the-player-piano": "depression stock market",
+  "what-does-a-player-piano-have-to-do-with-flight-simulators": "link trainer pilot",
+  "why-is-it-called-a-piano-roll-in-music-software": "daw piano roll view fl studio logic grid",
+  "how-popular-were-player-pianos": "how many sold sales figures"
+ }
+}

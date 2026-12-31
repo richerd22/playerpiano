@@ -1,0 +1,184 @@
+[
+ {
+  "date": "1876",
+  "label": "The Pianista",
+  "detail": "Shown at the Philadelphia Centennial.",
+  "era": "Cabinet",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "date": "1895",
+  "label": "Votey's workshop",
+  "detail": "A working machine in Detroit.",
+  "era": "Cabinet",
+  "source_url": "https://pianola.org/factsheets/votey.cfm"
+ },
+ {
+  "date": "1898",
+  "label": "The Pianola",
+  "detail": "Aeolian starts selling it.",
+  "era": "Cabinet",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "date": "1900",
+  "label": "QRS",
+  "detail": "The roll company is founded.",
+  "era": "Rolls",
+  "source_url": "https://www.btpm.org/arts-culture/2019-08-23/a-buffalo-love-story-bob-berkman-the-player-piano-and-qrs-music-rolls-video"
+ },
+ {
+  "date": "1900-05-22",
+  "label": "The patent",
+  "detail": "Votey's Pianola patent is issued.",
+  "era": "Cabinet",
+  "source_url": "https://pianola.org/factsheets/votey.cfm"
+ },
+ {
+  "date": "1902",
+  "label": "Two songs",
+  "detail": "White-Smith sues Apollo over piano rolls.",
+  "era": "Court",
+  "source_url": "https://www.cambridge.org/core/product/CA31391A2210F395B34202885DF6285C/core-reader"
+ },
+ {
+  "date": "1904-05-21",
+  "label": "Touch",
+  "detail": "Welte and Bockisch file their reproducing piano patent.",
+  "era": "Reproducing",
+  "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
+ },
+ {
+  "date": "1906-04",
+  "label": "Grieg",
+  "detail": "Records for Welte.",
+  "era": "Reproducing",
+  "source_url": "https://pianola.org/reproducing/reproducing.cfm"
+ },
+ {
+  "date": "1908",
+  "label": "Buffalo",
+  "detail": "Makers agree on one 88-note roll.",
+  "era": "Rolls",
+  "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
+ },
+ {
+  "date": "1908-02-24",
+  "label": "White-Smith v. Apollo",
+  "detail": "The Supreme Court says a roll isn't a copy.",
+  "era": "Court",
+  "source_url": "https://en.wikipedia.org/wiki/White-Smith_Music_Publishing_Co._v._Apollo_Co."
+ },
+ {
+  "date": "1909",
+  "label": "A new law",
+  "detail": "Congress sets a fee for mechanical copies.",
+  "era": "Court",
+  "source_url": "https://blogs.law.gwu.edu/mcir/?p=5658"
+ },
+ {
+  "date": "1912",
+  "label": "The marking piano",
+  "detail": "QRS starts recording pianists by hand.",
+  "era": "Rolls",
+  "source_url": "https://buffaloah.com/a/niag/1026/1026.html"
+ },
+ {
+  "date": "1914-03",
+  "label": "Duo-Art",
+  "detail": "Aeolian's reproducing piano goes on sale.",
+  "era": "Reproducing",
+  "source_url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
+ },
+ {
+  "date": "1919",
+  "label": "Half",
+  "detail": "Players reach about half of American piano sales.",
+  "era": "Boom",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/201003/2010.03.27.04.html"
+ },
+ {
+  "date": "1921",
+  "label": "Cook",
+  "detail": "J. Lawrence Cook joins QRS.",
+  "era": "Rolls",
+  "source_url": "https://www.mmdigest.com/archives/Digests/199712/1997.12.16.07.html"
+ },
+ {
+  "date": "1922-12-07",
+  "label": "The Smithsonian",
+  "detail": "Votey's first Pianola is presented to the museum.",
+  "era": "Boom",
+  "source_url": "https://pianola.org/factsheets/votey.cfm"
+ },
+ {
+  "date": "1923",
+  "label": "The peak",
+  "detail": "194,855 players sold.",
+  "era": "Boom",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/200107/2001.07.11.07.html"
+ },
+ {
+  "date": "1926",
+  "label": "Louder records",
+  "detail": "The electric phonograph arrives.",
+  "era": "Decline",
+  "source_url": "https://www.mmdigest.com/archives/Digests/200103/2001.03.03.01.html"
+ },
+ {
+  "date": "1929-10",
+  "label": "The crash",
+  "detail": "Sales are already down 81 percent.",
+  "era": "Decline",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/200104/2001.04.12.04.html"
+ },
+ {
+  "date": "1932",
+  "label": "None",
+  "detail": "Factories ship no players.",
+  "era": "Decline",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "date": "1947",
+  "label": "A hole punch",
+  "detail": "Nancarrow has one copied in New York.",
+  "era": "Afterlife",
+  "source_url": "https://brahms.ircam.fr/conlon-nancarrow"
+ },
+ {
+  "date": "1966",
+  "label": "To Buffalo",
+  "detail": "QRS moves.",
+  "era": "Afterlife",
+  "source_url": "https://www.btpm.org/arts-culture/2019-08-23/a-buffalo-love-story-bob-berkman-the-player-piano-and-qrs-music-rolls-video"
+ },
+ {
+  "date": "1987",
+  "label": "Disklavier",
+  "detail": "Yamaha's digital player goes on sale in the US.",
+  "era": "Afterlife",
+  "source_url": "https://en.wikipedia.org/wiki/Disklavier"
+ },
+ {
+  "date": "2008-12-31",
+  "label": "The last roll",
+  "detail": "QRS stops mass production at noon.",
+  "era": "Afterlife",
+  "source_url": "https://mmdigest.com/Archives/Digests/200901/2009.01.03.03.html"
+ },
+ {
+  "date": "2019-11",
+  "label": "Buffalo's last",
+  "detail": "The final rolls made in Buffalo are for Christmas.",
+  "era": "Afterlife",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/202006/2020.06.15.03.html"
+ },
+ {
+  "date": "2026",
+  "label": "Pianolatron",
+  "detail": "Stanford announces a browser player for old rolls.",
+  "era": "Afterlife",
+  "source_url": "https://library.stanford.edu/news/piano-rolls-bridging-technology-and-musical-expression"
+ }
+]

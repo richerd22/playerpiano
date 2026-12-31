@@ -1,0 +1,79 @@
+# The Player Piano: how it works, and how it ended up in your software
+
+> An independent, cited guide to the player piano: how a roll of punched paper plays a piano, the Pianola craze, reproducing pianos, the Supreme Court case behind songwriters' royalties, Conlon Nancarrow, and the last piano roll.
+
+Independent cited field guide, 3,451 words, 45 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
+
+## Sections
+- [The thing on wheels](https://playerpiano.cold.fyi/pianola/): The first successful player piano wasn't a piano. It was a cabinet you rolled up to one, with a row of wooden fingers that pressed the keys. Its inventor built it at home in Detroit in 1895. An advertising department made it a household word.
+- [How it works](https://playerpiano.cold.fyi/air/): It runs on suction. Pumping the pedals pulls air out of the machine. A hole in the paper lets a little air back in, at one spot, and that puff is enough to collapse a tiny bellows and pull down a key.
+- [The rolls](https://playerpiano.cold.fyi/rolls/): A roll is a computer program on paper. Some were laid out from sheet music, some were played by hand, and one man made more of them than anybody could count, under several names. Until 1908 a roll made for one brand might not fit another.
+- [The ghost in the good one](https://playerpiano.cold.fyi/ghosts/): An ordinary roll knew which notes to play. A reproducing piano also knew how hard. From 1904 it could play back a particular pianist's performance, touch and all, and Rachmaninoff, Gershwin, Grieg and Debussy all sat down and recorded for it.
+- [The boom](https://playerpiano.cold.fyi/boom/): Player pianos went from about a tenth of American piano sales in 1909 to half in 1919. In the best year, 1923, about 200,000 were sold. For a while the most advanced machine in an ordinary house was the piano.
+- [The holes go to court](https://playerpiano.cold.fyi/court/): In 1908 the Supreme Court decided that a piano roll wasn't a copy of a song, because a person couldn't read it. Roll companies owed composers nothing. Congress reversed that the following year, and the fix it invented still pays songwriters today.
+- [A nickel in the piano](https://playerpiano.cold.fyi/nickel/): Before the jukebox there was a piano with a coin slot. It played in public rooms, sometimes with drums and a violin inside. And one man connected with them went on to build the first famous flight simulator.
+- [What killed it](https://playerpiano.cold.fyi/crash/): Not the crash of 1929. By the time the stock market fell, player piano sales had already dropped 81 percent. Radio had arrived, records had started to sound good, and fashion had moved on.
+- [The man who wrote for nobody's hands](https://playerpiano.cold.fyi/nancarrow/): Conlon Nancarrow lived in Mexico City and spent about 40 years writing piano music that no pianist could play. He punched the rolls himself.
+- [The piano roll on your screen](https://playerpiano.cold.fyi/midi/): Open any music software and there's a grid: a keyboard down the side, colored bars for the notes, time running across. It's called the piano roll, and it is one, turned sideways.
+- [The last roll](https://playerpiano.cold.fyi/last/): The last piano roll has been announced more than once. QRS, of Buffalo, stopped mass production at noon on December 31, 2008. Then, more quietly, somebody there kept punching.
+- [The odd stuff](https://playerpiano.cold.fyi/odd/): One went to the Arctic. Mark Twain owned the bigger version. And in 1891 a Texas newspaper liked the idea because the cook could now entertain the guests.
+
+## Tools and data
+- Player pianos by name: Pianola, Welte-Mignon, Duo-Art, Ampico and more: https://playerpiano.cold.fyi/machines/ (data https://playerpiano.cold.fyi/machines.json)
+- Player pianos in numbers: sales by year, prices, rolls and notes: https://playerpiano.cold.fyi/numbers/ (data https://playerpiano.cold.fyi/numbers.json)
+- Every passage with its heading, link and plain text: https://playerpiano.cold.fyi/finds.json
+- https://playerpiano.cold.fyi/sections.json, https://playerpiano.cold.fyi/sources.json, https://playerpiano.cold.fyi/timeline.json
+- Everything on one page: https://playerpiano.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://encore.cold.fyi/ - The Encore: why bands leave and come back
+- https://claw.cold.fyi/ - The Claw: how claw machines work
+- https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work
+- https://jukebox.cold.fyi/ - The Jukebox: who owned the jukebox and who got paid
+- https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how phones learned to sing
+- https://click.cold.fyi/ - The Click: who keeps the time
+- https://horn.cold.fyi/ - The Horn: who honks, and what it means
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

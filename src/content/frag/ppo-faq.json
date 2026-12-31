@@ -1,0 +1,62 @@
+[
+ {
+  "q": "How does a player piano work?",
+  "a": "By suction. Pedals pull air out of the machine. A hole in the paper roll lets a puff back in, which trips a valve, collapses a small bellows and pulls down a key.",
+  "section": "air"
+ },
+ {
+  "q": "Who invented the player piano?",
+  "a": "Edwin Votey built the first successful one in Detroit in 1895. Others had tried before him.",
+  "section": "pianola"
+ },
+ {
+  "q": "What is the difference between a pianola and a player piano?",
+  "a": "Pianola was Aeolian's brand, first for a cabinet you pushed up to a piano. A player piano has the works built in. People came to use the words interchangeably.",
+  "section": "pianola"
+ },
+ {
+  "q": "Is a player piano electric?",
+  "a": "The classic home model isn't. You pump it with your feet. Coin-operated ones were electric.",
+  "section": "air"
+ },
+ {
+  "q": "When were player pianos popular?",
+  "a": "From about 1900 to the late 1920s. The best year was 1923.",
+  "section": "boom"
+ },
+ {
+  "q": "Why did player pianos go out of style?",
+  "a": "Radio, better record players and fashion. Sales had fallen 81 percent before the crash of 1929 could affect them.",
+  "section": "crash"
+ },
+ {
+  "q": "What is a reproducing piano?",
+  "a": "A player piano that also copies how loudly the pianist played.",
+  "section": "ghosts"
+ },
+ {
+  "q": "Did famous pianists record piano rolls?",
+  "a": "Yes: Rachmaninoff, Gershwin, Debussy, Grieg, Mahler, Joplin, Fats Waller and many more.",
+  "section": "ghosts"
+ },
+ {
+  "q": "Are piano rolls still made?",
+  "a": "In small numbers. Mass production at QRS ended on December 31, 2008.",
+  "section": "last"
+ },
+ {
+  "q": "Why does music software have a piano roll?",
+  "a": "It shows notes the way a paper roll does, with pitch across one side and time along the other.",
+  "section": "midi"
+ },
+ {
+  "q": "What did the Supreme Court say about piano rolls?",
+  "a": "In 1908 it said a roll wasn't a copy of the song, because people couldn't read it. Congress changed the law in 1909.",
+  "section": "court"
+ },
+ {
+  "q": "Can I hear old piano rolls online?",
+  "a": "Yes. Stanford University has scanned many and made them playable in a browser.",
+  "section": "midi"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Pianista",
+  "year": "1876",
+  "kind": "Push-up",
+  "place": "France",
+  "detail": "Fourneaux's piano-playing cabinet, shown at the Philadelphia Centennial. Too expensive to catch on.",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Votey's first machine",
+  "year": "1895",
+  "kind": "Push-up",
+  "place": "Detroit",
+  "detail": "Built in a home workshop.",
+  "source_url": "https://pianola.org/factsheets/votey.cfm"
+ },
+ {
+  "name": "Pianola",
+  "year": "1898",
+  "kind": "Push-up",
+  "place": "United States",
+  "detail": "Aeolian's cabinet on casters. The brand became the word.",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Coin piano by Roth and Engelhardt",
+  "year": "1898",
+  "kind": "Coin-operated",
+  "place": "United States",
+  "detail": "Electric, 44 notes, one nickel.",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Orchestrelle",
+  "year": "1897",
+  "kind": "Reed organ",
+  "place": "United States",
+  "detail": "Aeolian's roll-playing organ, up to nine feet tall. Mark Twain had one.",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Welte-Mignon",
+  "year": "1904",
+  "kind": "Reproducing",
+  "place": "Germany",
+  "detail": "The first to play back a pianist's touch.",
+  "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
+ },
+ {
+  "name": "Built-in player piano",
+  "year": "1903",
+  "kind": "Player piano",
+  "place": "United States",
+  "detail": "The works move inside. The cabinet is obsolete by 1910.",
+  "source_url": "https://www.nps.gov/jeff/blogs/player-piano.htm"
+ },
+ {
+  "name": "Ampico",
+  "year": "1911",
+  "kind": "Reproducing",
+  "place": "United States",
+  "detail": "Rachmaninoff's label.",
+  "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
+ },
+ {
+  "name": "Duo-Art",
+  "year": "1914",
+  "kind": "Reproducing",
+  "place": "United States",
+  "detail": "Aeolian's reproducing piano, with 16 levels of loudness.",
+  "source_url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
+ },
+ {
+  "name": "Concertola",
+  "year": "1920s",
+  "kind": "Roll changer",
+  "place": "United States",
+  "detail": "A cabinet that held several rolls and changed them by remote.",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Link coin piano",
+  "year": "1910s",
+  "kind": "Coin-operated",
+  "place": "United States",
+  "detail": "Ran on an endless loop of paper.",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Disklavier",
+  "year": "1987",
+  "kind": "Digital",
+  "place": "Japan",
+  "detail": "Yamaha's acoustic piano with sensors and solenoids.",
+  "source_url": "https://en.wikipedia.org/wiki/Disklavier"
+ },
+ {
+  "name": "Pianolatron",
+  "year": "2026",
+  "kind": "Software",
+  "place": "United States",
+  "detail": "Stanford's app for playing scanned rolls in a browser.",
+  "source_url": "https://library.stanford.edu/news/piano-rolls-bridging-technology-and-musical-expression"
+ }
+]

@@ -1,0 +1,185 @@
+[
+ {
+  "n": 1,
+  "slug": "pianola",
+  "title": "The thing on wheels",
+  "short": "The first successful player piano wasn't a piano. It was a cabinet you rolled up to one, with a row of wooden fingers that pressed the keys. Its inventor built it at home in Detroit in 1895. An advertising department made it a household word.",
+  "url": "https://playerpiano.cold.fyi/pianola/",
+  "words": 290,
+  "sources": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "n": 2,
+  "slug": "air",
+  "title": "How it works",
+  "short": "It runs on suction. Pumping the pedals pulls air out of the machine. A hole in the paper lets a little air back in, at one spot, and that puff is enough to collapse a tiny bellows and pull down a key.",
+  "url": "https://playerpiano.cold.fyi/air/",
+  "words": 318,
+  "sources": [
+   2,
+   3,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "rolls",
+  "title": "The rolls",
+  "short": "A roll is a computer program on paper. Some were laid out from sheet music, some were played by hand, and one man made more of them than anybody could count, under several names. Until 1908 a roll made for one brand might not fit another.",
+  "url": "https://playerpiano.cold.fyi/rolls/",
+  "words": 384,
+  "sources": [
+   2,
+   3,
+   6,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "ghosts",
+  "title": "The ghost in the good one",
+  "short": "An ordinary roll knew which notes to play. A reproducing piano also knew how hard. From 1904 it could play back a particular pianist's performance, touch and all, and Rachmaninoff, Gershwin, Grieg and Debussy all sat down and recorded for it.",
+  "url": "https://playerpiano.cold.fyi/ghosts/",
+  "words": 305,
+  "sources": [
+   2,
+   6,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ {
+  "n": 5,
+  "slug": "boom",
+  "title": "The boom",
+  "short": "Player pianos went from about a tenth of American piano sales in 1909 to half in 1919. In the best year, 1923, about 200,000 were sold. For a while the most advanced machine in an ordinary house was the piano.",
+  "url": "https://playerpiano.cold.fyi/boom/",
+  "words": 251,
+  "sources": [
+   2,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ {
+  "n": 6,
+  "slug": "court",
+  "title": "The holes go to court",
+  "short": "In 1908 the Supreme Court decided that a piano roll wasn't a copy of a song, because a person couldn't read it. Roll companies owed composers nothing. Congress reversed that the following year, and the fix it invented still pays songwriters today.",
+  "url": "https://playerpiano.cold.fyi/court/",
+  "words": 360,
+  "sources": [
+   24,
+   25,
+   26,
+   27
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "nickel",
+  "title": "A nickel in the piano",
+  "short": "Before the jukebox there was a piano with a coin slot. It played in public rooms, sometimes with drums and a violin inside. And one man connected with them went on to build the first famous flight simulator.",
+  "url": "https://playerpiano.cold.fyi/nickel/",
+  "words": 201,
+  "sources": [
+   2
+  ]
+ },
+ {
+  "n": 8,
+  "slug": "crash",
+  "title": "What killed it",
+  "short": "Not the crash of 1929. By the time the stock market fell, player piano sales had already dropped 81 percent. Radio had arrived, records had started to sound good, and fashion had moved on.",
+  "url": "https://playerpiano.cold.fyi/crash/",
+  "words": 275,
+  "sources": [
+   2,
+   3,
+   4,
+   21,
+   22,
+   28
+  ]
+ },
+ {
+  "n": 9,
+  "slug": "nancarrow",
+  "title": "The man who wrote for nobody's hands",
+  "short": "Conlon Nancarrow lived in Mexico City and spent about 40 years writing piano music that no pianist could play. He punched the rolls himself.",
+  "url": "https://playerpiano.cold.fyi/nancarrow/",
+  "words": 301,
+  "sources": [
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ]
+ },
+ {
+  "n": 10,
+  "slug": "midi",
+  "title": "The piano roll on your screen",
+  "short": "Open any music software and there's a grid: a keyboard down the side, colored bars for the notes, time running across. It's called the piano roll, and it is one, turned sideways.",
+  "url": "https://playerpiano.cold.fyi/midi/",
+  "words": 292,
+  "sources": [
+   9,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40
+  ]
+ },
+ {
+  "n": 11,
+  "slug": "last",
+  "title": "The last roll",
+  "short": "The last piano roll has been announced more than once. QRS, of Buffalo, stopped mass production at noon on December 31, 2008. Then, more quietly, somebody there kept punching.",
+  "url": "https://playerpiano.cold.fyi/last/",
+  "words": 210,
+  "sources": [
+   41,
+   42,
+   43,
+   44,
+   45
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "odd",
+  "title": "The odd stuff",
+  "short": "One went to the Arctic. Mark Twain owned the bigger version. And in 1891 a Texas newspaper liked the idea because the cook could now entertain the guests.",
+  "url": "https://playerpiano.cold.fyi/odd/",
+  "words": 162,
+  "sources": [
+   2,
+   4,
+   23
+  ]
+ }
+]
