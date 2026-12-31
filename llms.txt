@@ -2,23 +2,33 @@
 
 > An independent, cited guide to the player piano: how a roll of punched paper plays a piano, the Pianola craze, reproducing pianos, the Supreme Court case behind songwriters' royalties, Conlon Nancarrow, and the last piano roll.
 
-Independent cited field guide, 3,451 words, 45 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
+Independent cited field guide, 6,967 words, 98 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
 
 ## Sections
+- [Before the paper](https://playerpiano.cold.fyi/before/): Machines were playing music long before the piano roll. They did it with pins on a barrel, which meant a machine knew a few tunes and that was it. The leap was borrowed from weaving: put the music on paper, and one machine can play anything.
 - [The thing on wheels](https://playerpiano.cold.fyi/pianola/): The first successful player piano wasn't a piano. It was a cabinet you rolled up to one, with a row of wooden fingers that pressed the keys. Its inventor built it at home in Detroit in 1895. An advertising department made it a household word.
 - [How it works](https://playerpiano.cold.fyi/air/): It runs on suction. Pumping the pedals pulls air out of the machine. A hole in the paper lets a little air back in, at one spot, and that puff is enough to collapse a tiny bellows and pull down a key.
+- [Let Paderewski teach you](https://playerpiano.cold.fyi/selling/): The Pianola was sold with a promise: you, tonight, could play like a master. Aeolian printed the instructions right on the paper, as a wavy red line to follow with a lever. Then it got the masters to sign letters saying it worked.
+- [The boom](https://playerpiano.cold.fyi/boom/): Player pianos went from about a tenth of American piano sales in 1909 to half in 1919. In the best year, 1923, about 200,000 were sold. For a while the most advanced machine in an ordinary house was the piano.
 - [The rolls](https://playerpiano.cold.fyi/rolls/): A roll is a computer program on paper. Some were laid out from sheet music, some were played by hand, and one man made more of them than anybody could count, under several names. Until 1908 a roll made for one brand might not fit another.
 - [The ghost in the good one](https://playerpiano.cold.fyi/ghosts/): An ordinary roll knew which notes to play. A reproducing piano also knew how hard. From 1904 it could play back a particular pianist's performance, touch and all, and Rachmaninoff, Gershwin, Grieg and Debussy all sat down and recorded for it.
-- [The boom](https://playerpiano.cold.fyi/boom/): Player pianos went from about a tenth of American piano sales in 1909 to half in 1919. In the best year, 1923, about 200,000 were sold. For a while the most advanced machine in an ordinary house was the piano.
+- [Gershwin's four hands](https://playerpiano.cold.fyi/gershwin/): George Gershwin learned the piano by putting his fingers on keys that were already moving. Ten years later he was making rolls for a living, under several names. Seventy years after that, his rolls were played on a computer-driven piano and sold as a new record.
+- [Slowed down, in Harlem](https://playerpiano.cold.fyi/harlem/): For a young pianist in the 1920s, the roll was a teacher you could slow down. Duke Ellington and Fats Waller both learned the hardest piece in New York by laying their fingers on the sinking keys.
+- [The March King objects](https://playerpiano.cold.fyi/sousa/): In 1906 the most famous composer in America wrote a magazine article saying that machines would ruin music. It's often quoted as a grumpy man being wrong about the future. He was also a composer who wasn't being paid.
 - [The holes go to court](https://playerpiano.cold.fyi/court/): In 1908 the Supreme Court decided that a piano roll wasn't a copy of a song, because a person couldn't read it. Roll companies owed composers nothing. Congress reversed that the following year, and the fix it invented still pays songwriters today.
 - [A nickel in the piano](https://playerpiano.cold.fyi/nickel/): Before the jukebox there was a piano with a coin slot. It played in public rooms, sometimes with drums and a violin inside. And one man connected with them went on to build the first famous flight simulator.
+- [The violin that played itself](https://playerpiano.cold.fyi/violin/): Once a machine could play the piano, somebody was going to try the violin. Two companies got it to work. One stood three real violins inside a spinning ring of horsehair. The other did it with magnets.
+- [Music for no hands](https://playerpiano.cold.fyi/impossible/): Some composers looked at the player piano and saw a second-rate pianist. Others saw a machine with 88 fingers and no fear. One of them asked for 16 at once, plus airplane propellers.
+- [The movie star and the torpedo](https://playerpiano.cold.fyi/torpedo/): In 1942 a Hollywood star and the composer of *Ballet Mécanique* patented a way to stop an enemy from jamming a radio-controlled torpedo. Two player piano rolls, one on the ship and one in the torpedo, would keep both hopping between 88 frequencies in step.
 - [What killed it](https://playerpiano.cold.fyi/crash/): Not the crash of 1929. By the time the stock market fell, player piano sales had already dropped 81 percent. Radio had arrived, records had started to sound good, and fashion had moved on.
 - [The man who wrote for nobody's hands](https://playerpiano.cold.fyi/nancarrow/): Conlon Nancarrow lived in Mexico City and spent about 40 years writing piano music that no pianist could play. He punched the rolls himself.
-- [The piano roll on your screen](https://playerpiano.cold.fyi/midi/): Open any music software and there's a grid: a keyboard down the side, colored bars for the notes, time running across. It's called the piano roll, and it is one, turned sideways.
 - [The last roll](https://playerpiano.cold.fyi/last/): The last piano roll has been announced more than once. QRS, of Buffalo, stopped mass production at noon on December 31, 2008. Then, more quietly, somebody there kept punching.
+- [The piano roll on your screen](https://playerpiano.cold.fyi/midi/): Open any music software and there's a grid: a keyboard down the side, colored bars for the notes, time running across. It's called the piano roll, and it is one, turned sideways.
+- [The free one on the curb](https://playerpiano.cold.fyi/own/): People give player pianos away all the time. The piano is free. The piano movers aren't, and neither is the hundred-year-old rubber inside. Fixing one up usually costs more than it will ever be worth, and people do it anyway.
 - [The odd stuff](https://playerpiano.cold.fyi/odd/): One went to the Arctic. Mark Twain owned the bigger version. And in 1891 a Texas newspaper liked the idea because the cook could now entertain the guests.
 
 ## Tools and data
+- Who's on the rolls: pianists and composers of the player piano: https://playerpiano.cold.fyi/people/ (data https://playerpiano.cold.fyi/people.json)
 - Player pianos by name: Pianola, Welte-Mignon, Duo-Art, Ampico and more: https://playerpiano.cold.fyi/machines/ (data https://playerpiano.cold.fyi/machines.json)
 - Player pianos in numbers: sales by year, prices, rolls and notes: https://playerpiano.cold.fyi/numbers/ (data https://playerpiano.cold.fyi/numbers.json)
 - Every passage with its heading, link and plain text: https://playerpiano.cold.fyi/finds.json
@@ -28,6 +38,7 @@ Independent cited field guide, 3,451 words, 45 sources, updated December 2026. I
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://slot.cold.fyi/ - The Slot: how slot machines work
 - https://encore.cold.fyi/ - The Encore: why bands leave and come back
 - https://claw.cold.fyi/ - The Claw: how claw machines work
 - https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work

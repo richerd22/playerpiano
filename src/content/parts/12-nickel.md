@@ -6,7 +6,7 @@
 
 A player piano for a public room. It was electric, it took a nickel, and it needed no pedaling. Roth and Engelhardt built one in 1898, a 44-note machine.[^ppo-ah]
 
-Makers kept adding things: a mandolin effect, drums, organ pipes, even a real violin.[^ppo-ah] The elaborate ones are often called orchestrions.
+Makers kept adding things: a mandolin effect, drums, organ pipes, even a real violin.[^ppo-ah] The elaborate ones are often called [orchestrions](/violin/).
 
 They did well up to Prohibition and dropped away in the late 1920s.[^ppo-ah] The next thing in the corner was [the jukebox](https://jukebox.cold.fyi/route/#who-owns-the-jukebox-in-a-bar).
 

@@ -10,7 +10,7 @@ MIDI itself does the same job as the paper. It doesn't store sound. It stores in
 
 ### Do they still make player pianos?
 
-Yes. Yamaha's Disklavier went on sale in the United States in 1987. It's a real piano with sensors to record you and electric solenoids to press the keys.[^ppo-wdisk] It's the reproducing piano again, without the paper.
+Yes. Yamaha's Disklavier went on sale in the United States in 1987. It's a real piano with sensors to record you and electric solenoids to press the keys.[^ppo-wdisk] It's the reproducing piano again, without the paper. [Gershwin's rolls](/gershwin/) were reissued on one.
 
 ### Can you hear old piano rolls online?
 

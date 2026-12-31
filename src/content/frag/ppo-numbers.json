@@ -198,5 +198,77 @@
   "figure": "2 cents",
   "detail": "Set by Congress.",
   "source_url": "https://blogs.law.gwu.edu/mcir/?p=5658"
+ },
+ {
+  "name": "Gershwin's rolls",
+  "year": "1916-27",
+  "kind": "Music",
+  "figure": "About 130",
+  "detail": "Some under other names.",
+  "source_url": "https://time.com/archive/6724646/gershwin-by-george/"
+ },
+ {
+  "name": "Player pianos in Ballet Mecanique",
+  "year": "1924",
+  "kind": "Music",
+  "figure": "16",
+  "detail": "Plus three propellers.",
+  "source_url": "https://medias.ircam.fr/en/composer/george-antheil/workcourse"
+ },
+ {
+  "name": "Composers asked to write for the Pianola",
+  "year": "1917",
+  "kind": "Music",
+  "figure": "About 20",
+  "detail": "Stravinsky answered first.",
+  "source_url": "https://www.thomaspatteson.com/uploads/7/3/8/8/7388316/player_piano.pdf"
+ },
+ {
+  "name": "Horsehairs in the Violina's bow",
+  "year": "1908",
+  "kind": "Machines",
+  "figure": "1,344",
+  "detail": "",
+  "source_url": "https://www.rickcrandall.net/ultimate-music-collectible-automatic-violin-piano/"
+ },
+ {
+  "name": "Frequencies in the Lamarr and Antheil patent",
+  "year": "1942",
+  "kind": "Machines",
+  "figure": "88",
+  "detail": "One for each row of holes.",
+  "source_url": "https://insidegnss.com/player-pianos-sex-appeal-and-patent-2292387/"
+ },
+ {
+  "name": "Aeolian's capital at its 1903 merger",
+  "year": "1903",
+  "kind": "Money",
+  "figure": "$10 million",
+  "detail": "",
+  "source_url": "https://www.oxfordmusiconline.com/grovemusic/display/10.1093/gmo/9781561592630.001.0001/omo-9781561592630-e-4002261114"
+ },
+ {
+  "name": "Value of an unrestored upright player",
+  "year": "Now",
+  "kind": "Money",
+  "figure": "$200 to $2,000",
+  "detail": "A collectors' association's range.",
+  "source_url": "https://www.amica.org/faqs.htm"
+ },
+ {
+  "name": "Money back on a restoration",
+  "year": "Now",
+  "kind": "Money",
+  "figure": "35 cents on the dollar",
+  "detail": "One dealer's estimate.",
+  "source_url": "https://www.player-care.com/values.html"
+ },
+ {
+  "name": "Rebuilding a player mechanism",
+  "year": "Now",
+  "kind": "Money",
+  "figure": "About £3,500",
+  "detail": "One UK workshop.",
+  "source_url": "https://pianolarestoration.co.uk/restoration/"
  }
 ]

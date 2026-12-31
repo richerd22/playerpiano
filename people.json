@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Ignacy Jan Paderewski",
+  "year": "1900s on",
+  "kind": "Pianist",
+  "place": "Aeolian",
+  "detail": "Drew Metrostyle lines before he made reproducing rolls.",
+  "source_url": "https://www.pianola.org/journal/journal_vol21-22.cfm"
+ },
+ {
+  "name": "Gustav Mahler",
+  "year": "1905",
+  "kind": "Composer",
+  "place": "Welte",
+  "detail": "Better known for orchestras than piano.",
+  "source_url": "https://en.wikipedia.org/wiki/Piano_roll"
+ },
+ {
+  "name": "Edvard Grieg",
+  "year": "1906",
+  "kind": "Composer",
+  "place": "Welte",
+  "detail": "Recorded in April 1906, the year before he died.",
+  "source_url": "https://pianola.org/reproducing/reproducing.cfm"
+ },
+ {
+  "name": "Eubie Blake",
+  "year": "1910s-1970s",
+  "kind": "Jazz",
+  "place": "QRS and others",
+  "detail": "Among the players of QRS's recording piano.",
+  "source_url": "https://buffaloah.com/a/niag/1026/1026.html"
+ },
+ {
+  "name": "Scott Joplin",
+  "year": "1916",
+  "kind": "Composer",
+  "place": "Rolls survive",
+  "detail": "The composer of the rag on the front page.",
+  "source_url": "https://en.wikipedia.org/wiki/Piano_roll"
+ },
+ {
+  "name": "George Gershwin",
+  "year": "1916-27",
+  "kind": "Composer",
+  "place": "Perfection, Duo-Art and others",
+  "detail": "About 130 rolls, some under made-up names.",
+  "source_url": "https://time.com/archive/6724646/gershwin-by-george/"
+ },
+ {
+  "name": "Igor Stravinsky",
+  "year": "1917",
+  "kind": "Composer",
+  "place": "London",
+  "detail": "Wrote the first well-known piece meant for the machine.",
+  "source_url": "https://www.thomaspatteson.com/uploads/7/3/8/8/7388316/player_piano.pdf"
+ },
+ {
+  "name": "James P. Johnson",
+  "year": "1917 on",
+  "kind": "Jazz",
+  "place": "Half a dozen companies",
+  "detail": "His \"Carolina Shout\" taught Ellington and Waller.",
+  "source_url": "https://jazzprofiles.com/profile/james-p-johnson/"
+ },
+ {
+  "name": "Sergei Rachmaninoff",
+  "year": "1919 on",
+  "kind": "Composer",
+  "place": "Ampico",
+  "detail": "One of its biggest names.",
+  "source_url": "https://interlude.hk/listening-past-without-record-player/"
+ },
+ {
+  "name": "Fats Waller",
+  "year": "1920s",
+  "kind": "Jazz",
+  "place": "QRS",
+  "detail": "Real ones usually say Thomas Waller.",
+  "source_url": "https://www.mmdigest.com/archives/Digests/199712/1997.12.16.07.html"
+ },
+ {
+  "name": "Jelly Roll Morton",
+  "year": "1920s",
+  "kind": "Jazz",
+  "place": "Rolls survive",
+  "detail": "Better known for his discs.",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Reginald Reynolds",
+  "year": "1921",
+  "kind": "Player pianist",
+  "place": "London",
+  "detail": "First to perform Stravinsky's study for pianola.",
+  "source_url": "https://en.wikipedia.org/wiki/%C3%89tude_pour_pianola"
+ },
+ {
+  "name": "J. Lawrence Cook",
+  "year": "1921 on",
+  "kind": "Arranger",
+  "place": "QRS",
+  "detail": "10,000 to 20,000 rolls, many under other names.",
+  "source_url": "https://en.wikipedia.org/wiki/J._Lawrence_Cook"
+ },
+ {
+  "name": "Paul Hindemith",
+  "year": "1926",
+  "kind": "Composer",
+  "place": "Germany",
+  "detail": "Wrote a toccata straight onto the roll.",
+  "source_url": "https://www.playerpianokonzerte.de/Das_Repertoire.htm"
+ },
+ {
+  "name": "Frank Milne",
+  "year": "1933",
+  "kind": "Arranger",
+  "place": "Aeolian",
+  "detail": "Made the roll of An American in Paris straight onto paper.",
+  "source_url": "https://catalog.freelibrary.org/Record/1834003"
+ },
+ {
+  "name": "Conlon Nancarrow",
+  "year": "1948-92",
+  "kind": "Composer",
+  "place": "Mexico City",
+  "detail": "Punched his own, for nobody's hands.",
+  "source_url": "https://brahms.ircam.fr/conlon-nancarrow"
+ },
+ {
+  "name": "Claude Debussy",
+  "year": "Early 1900s",
+  "kind": "Composer",
+  "place": "Rolls survive",
+  "detail": "Playing his own music.",
+  "source_url": "https://en.wikipedia.org/wiki/Piano_roll"
+ },
+ {
+  "name": "Nikolai Medtner",
+  "year": "Undated",
+  "kind": "Composer",
+  "place": "Welte",
+  "detail": "Rolls survive.",
+  "source_url": "https://pianola.org/reproducing/reproducing.cfm"
+ },
+ {
+  "name": "Liberace",
+  "year": "Undated",
+  "kind": "Popular",
+  "place": "QRS",
+  "detail": "Sat down at the same recording piano.",
+  "source_url": "https://buffaloah.com/a/niag/1026/1026.html"
+ },
+ {
+  "name": "George Shearing",
+  "year": "Undated",
+  "kind": "Jazz",
+  "place": "QRS",
+  "detail": "Another visitor to the recording piano.",
+  "source_url": "https://buffaloah.com/a/niag/1026/1026.html"
+ }
+]

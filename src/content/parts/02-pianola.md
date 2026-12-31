@@ -4,7 +4,7 @@
 
 ### Who invented the player piano?
 
-Edwin Votey gets the credit, with company. He finished his first machine in his home workshop in Detroit by the summer of 1895.[^ppo-votey] People had been trying for decades. A Frenchman named Fourneaux showed one at the Philadelphia Centennial in 1876, but it cost too much.[^ppo-ah]
+Edwin Votey gets the credit, with company. He finished his first machine in his home workshop in Detroit by the summer of 1895.[^ppo-votey] [People had been trying for decades](/before/).
 
 Votey's was the first that worked well enough, and could be built cheaply enough, to sell. The Aeolian Company put it on the market in 1898.[^ppo-votey][^ppo-ah]
 

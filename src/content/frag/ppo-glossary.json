@@ -130,5 +130,47 @@
   "definition": "Music with so many notes that the screen turns solid black.",
   "section": "midi",
   "source_url": "https://midi.org/?p=120"
+ },
+ {
+  "term": "Barrel piano",
+  "definition": "A piano played by pins on a turning cylinder.",
+  "section": "before",
+  "source_url": "https://www.classiccat.net/iv/pianola.info.php"
+ },
+ {
+  "term": "Jacquard loom",
+  "definition": "A loom that wove patterns from punched cards.",
+  "section": "before",
+  "source_url": "https://www.tandfonline.com/doi/full/10.1080/01411896.2024.2377823"
+ },
+ {
+  "term": "Metrostyle",
+  "definition": "A line printed on a roll to guide the tempo.",
+  "section": "selling",
+  "source_url": "https://www.pianola.org/journal/journal_vol21-22.cfm"
+ },
+ {
+  "term": "Themodist",
+  "definition": "A device that made chosen notes louder.",
+  "section": "selling",
+  "source_url": "https://mbsi.org/plaintextjournal/volume-66-no-6-november-december-2020/"
+ },
+ {
+  "term": "Stride piano",
+  "definition": "A Harlem style from the 1920s, with a leaping left hand.",
+  "section": "harlem",
+  "source_url": "https://syncopatedtimes.com/speakeasies-to-symphonies-the-genius-of-james-p-johnson/"
+ },
+ {
+  "term": "Frequency hopping",
+  "definition": "Changing radio frequency over and over so a signal can't be jammed.",
+  "section": "torpedo",
+  "source_url": "https://invention.si.edu/invention-stories/movie-star-some-player-pianos-and-torpedoes"
+ },
+ {
+  "term": "Overdubbing",
+  "definition": "Adding a second performance on top of the first.",
+  "section": "gershwin",
+  "source_url": "https://en.wikipedia.org/wiki/Gershwin_Plays_Gershwin:_The_Piano_Rolls"
  }
 ]

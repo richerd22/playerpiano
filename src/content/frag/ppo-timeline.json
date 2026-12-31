@@ -1,5 +1,26 @@
 [
  {
+  "date": "1842",
+  "label": "Seytre",
+  "detail": "A French patent for music on punched cards.",
+  "era": "Before",
+  "source_url": "https://www.tandfonline.com/doi/full/10.1080/01411896.2024.2377823"
+ },
+ {
+  "date": "1857",
+  "label": "Welte's orchestrion",
+  "detail": "Built for the Grand Duke of Baden.",
+  "era": "Before",
+  "source_url": "https://www.pianola.org/history/history_orchestrions.cfm"
+ },
+ {
+  "date": "1863",
+  "label": "Fourneaux",
+  "detail": "A piano player worked by bellows.",
+  "era": "Before",
+  "source_url": "https://www.classiccat.net/iv/pianola.info.php"
+ },
+ {
   "date": "1876",
   "label": "The Pianista",
   "detail": "Shown at the Philadelphia Centennial.",
@@ -42,11 +63,25 @@
   "source_url": "https://www.cambridge.org/core/product/CA31391A2210F395B34202885DF6285C/core-reader"
  },
  {
+  "date": "1903",
+  "label": "The red line",
+  "detail": "Aeolian prints the Metrostyle on its rolls.",
+  "era": "Cabinet",
+  "source_url": "https://www.pianola.org/journal/journal_vol21-22.cfm"
+ },
+ {
   "date": "1904-05-21",
   "label": "Touch",
   "detail": "Welte and Bockisch file their reproducing piano patent.",
   "era": "Reproducing",
   "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
+ },
+ {
+  "date": "1906",
+  "label": "Themodist",
+  "detail": "A way to bring out the tune.",
+  "era": "Cabinet",
+  "source_url": "https://mbsi.org/plaintextjournal/volume-66-no-6-november-december-2020/"
  },
  {
   "date": "1906-04",
@@ -56,11 +91,25 @@
   "source_url": "https://pianola.org/reproducing/reproducing.cfm"
  },
  {
+  "date": "1906-09",
+  "label": "Sousa objects",
+  "detail": "\"The Menace of Mechanical Music\" is published.",
+  "era": "Court",
+  "source_url": "https://www.cambridge.org/core/journals/journal-of-the-society-for-american-music/article/abs/john-philip-sousa-and-the-menace-of-mechanical-music/A9E621587BE7580ABD73AEF64D4B2DC8"
+ },
+ {
   "date": "1908",
   "label": "Buffalo",
   "detail": "Makers agree on one 88-note roll.",
   "era": "Rolls",
   "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
+ },
+ {
+  "date": "1908",
+  "label": "Violins",
+  "detail": "Hupfeld sells a machine that plays three of them.",
+  "era": "Boom",
+  "source_url": "https://www.rickcrandall.net/ultimate-music-collectible-automatic-violin-piano/"
  },
  {
   "date": "1908-02-24",
@@ -89,6 +138,27 @@
   "detail": "Aeolian's reproducing piano goes on sale.",
   "era": "Reproducing",
   "source_url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
+ },
+ {
+  "date": "1916-01",
+  "label": "Gershwin",
+  "detail": "His first two rolls come out. He's 17.",
+  "era": "Rolls",
+  "source_url": "http://albumlinernotes.com/The_Piano_Rolls__Vol_2.html"
+ },
+ {
+  "date": "1917",
+  "label": "Stravinsky",
+  "detail": "Writes a study for the Pianola.",
+  "era": "Boom",
+  "source_url": "https://en.wikipedia.org/wiki/%C3%89tude_pour_pianola"
+ },
+ {
+  "date": "1918-02",
+  "label": "\"Carolina Shout\"",
+  "detail": "James P. Johnson's first roll of it.",
+  "era": "Rolls",
+  "source_url": "https://jazzprofiles.com/profile/james-p-johnson/"
  },
  {
   "date": "1919",
@@ -126,6 +196,13 @@
   "source_url": "https://www.mmdigest.com/archives/Digests/200103/2001.03.03.01.html"
  },
  {
+  "date": "1926",
+  "label": "16 pianolas",
+  "detail": "Antheil's Ballet Mecanique is performed without them.",
+  "era": "Boom",
+  "source_url": "https://en.wikipedia.org//wiki/Ballet_Mecanique"
+ },
+ {
   "date": "1929-10",
   "label": "The crash",
   "detail": "Sales are already down 81 percent.",
@@ -138,6 +215,20 @@
   "detail": "Factories ship no players.",
   "era": "Decline",
   "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "date": "1933",
+  "label": "Milne",
+  "detail": "An American in Paris is made with no pianist.",
+  "era": "Rolls",
+  "source_url": "https://en.wikipedia.org/wiki/Gershwin_Plays_Gershwin:_The_Piano_Rolls"
+ },
+ {
+  "date": "1942-08-11",
+  "label": "The torpedo",
+  "detail": "Lamarr and Antheil get their patent.",
+  "era": "Afterlife",
+  "source_url": "https://insidegnss.com/player-pianos-sex-appeal-and-patent-2292387/"
  },
  {
   "date": "1947",

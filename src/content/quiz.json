@@ -118,5 +118,77 @@
   "answer": 3,
   "why": "At noon on New Year's Eve.",
   "section": "last"
+ },
+ {
+  "q": "What did the red line on a Metrostyle roll show?",
+  "options": [
+   "The tempo",
+   "The lyrics",
+   "The price",
+   "Where to stop"
+  ],
+  "answer": 0,
+  "why": "You followed it with a lever.",
+  "section": "selling"
+ },
+ {
+  "q": "How did Duke Ellington learn \"Carolina Shout\"?",
+  "options": [
+   "From sheet music",
+   "From a slowed-down piano roll",
+   "From the radio",
+   "From a film"
+  ],
+  "answer": 1,
+  "why": "Fingers on the moving keys.",
+  "section": "harlem"
+ },
+ {
+  "q": "Who called machine music a menace in 1906?",
+  "options": [
+   "Scott Joplin",
+   "Edwin Votey",
+   "John Philip Sousa",
+   "Harry Tremaine"
+  ],
+  "answer": 2,
+  "why": "He wanted composers to be paid.",
+  "section": "sousa"
+ },
+ {
+  "q": "What did two piano rolls do in Hedy Lamarr's patent?",
+  "options": [
+   "Played a tune",
+   "Kept two radios in step",
+   "Steered a ship",
+   "Opened a safe"
+  ],
+  "answer": 1,
+  "why": "Both hopped frequency together.",
+  "section": "torpedo"
+ },
+ {
+  "q": "How many player pianos did Antheil ask for?",
+  "options": [
+   "2",
+   "6",
+   "16",
+   "88"
+  ],
+  "answer": 2,
+  "why": "They couldn't be kept in time.",
+  "section": "impossible"
+ },
+ {
+  "q": "How did Hupfeld's machine bow a violin?",
+  "options": [
+   "With a robot arm",
+   "With a spinning ring of horsehair",
+   "With air",
+   "With a wheel of rosin"
+  ],
+  "answer": 1,
+  "why": "The violins leaned into it.",
+  "section": "violin"
  }
 ]

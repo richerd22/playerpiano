@@ -8,9 +8,9 @@ Inputs (R = the report folder):
   R/parts/NN-slug.md     one section each, starting "## Title"; footnotes as [^key]
   R/frag/*-sources.tsv   key <TAB> Publisher: Title <TAB> URL
   R/frag/*-glossary.json, *-timeline.json, *-faq.json, *-resources.json
-  R/frag/*-machines.json, *-numbers.json (see DATASETS for fields)
+  R/frag/*-people.json, *-machines.json, *-numbers.json (see DATASETS for fields)
   R/quiz.json, R/seo.json, R/gaps.json, R/corrections.json (optional)
-Outputs: hub, one page per section, /all/, /machines/, /numbers/, /glossary/, /sources/, /corrections/, 404,
+Outputs: hub, one page per section, /all/, /people/, /machines/, /numbers/, /glossary/, /sources/, /corrections/, 404,
 sitemap.xml, robots.txt, llms.txt, CNAME, favicon, and JSON copies of every dataset (AX).
 """
 import glob, html, json, math, os, re, sys, datetime
@@ -64,6 +64,10 @@ glossary = sorted({g["term"].lower(): g for g in jl("*-glossary.json")}.values()
 timeline = sorted(jl("*-timeline.json"), key=lambda t: str(t.get("date", "")))
 resources = jl("*-resources.json")
 DATASETS = [
+    {"key": "people", "glob": "*-people.json", "slug": "people", "title": "Who's on the rolls: pianists and composers of the player piano",
+     "desc": "{n} people who played, wrote or punched piano rolls, from Grieg to Nancarrow, each with a source.",
+     "kick": "On the label", "head": "{n} people", "note": "No ranking.", "chip": "kind",
+     "name": "name", "sub": ["year", "place"], "cols": [("When", "year"), ("Rolls for", "place"), ("What to know", "detail")], "ph": "Gershwin, jazz, composer...", "more": ("ghosts", "how touch was recorded")},
     {"key": "machines", "glob": "*-machines.json", "slug": "machines", "title": "Player pianos by name: Pianola, Welte-Mignon, Duo-Art, Ampico and more",
      "desc": "{n} machines that played themselves, from a French cabinet in 1876 to an app in 2026, each with its source.",
      "kick": "Off the floor", "head": "{n} machines", "note": "In date order. No ranking.", "chip": "kind",
@@ -73,7 +77,7 @@ DATASETS = [
      "kick": "By the roll", "head": "{n} numbers", "note": "Prices are in the money of the time.", "chip": "kind",
      "name": "name", "sub": ["year"], "cols": [("Subject", "kind"), ("Figure", "figure"), ("Notes", "detail")], "ph": "sales, price, notes...", "more": ("boom", "the boom years")},
 ]
-LABELS = {"machines": "machines", "numbers": "numbers"}
+LABELS = {"people": "people", "machines": "machines", "numbers": "numbers"}
 for d in DATASETS:
     d["rows"] = jl(d["glob"])
 PARTS = {}
@@ -208,7 +212,7 @@ def m_dataset(d):
         cells = "".join(f'<td>{status(r.get(c, "")) if c == "status" else cell(r.get(c, ""))}{srcu(r.get("source_url")) if i == len(d["cols"]) - 1 else ""}</td>' for i, (_, c) in enumerate(d["cols"]))
         body += f'<tr data-k="{E(r.get(d["chip"], "")) if d["chip"] else ""}" data-s="{E(srch)}"><td class="nm">{E(r.get(d["name"], ""))}' + (f'<br><span class="ex">{sub}</span>{srcu(r.get("origin_url")).replace(">source<", ">origin<")}' if sub else "") + f"</td>{cells}</tr>"
     head_cols = [d["head"].split(" ", 1)[1].capitalize().split(" ")[0]] if False else [""]
-    first = {"machines": "Machine", "numbers": "Number"}[d["key"]]
+    first = {"people": "Name", "machines": "Machine", "numbers": "Number"}[d["key"]]
     return mod(d["kick"], d["head"].format(n=len(rows)), d["note"], _tbl(d["key"][:2], [first] + [h for h, _ in d["cols"]], body, True, d["ph"], "k" if chips else None, chips), d["key"])
 
 
@@ -299,7 +303,7 @@ STAMP = datetime.date.fromisoformat(os.environ.get("PLAYERPIANO_UPDATED", PUBLIS
 UPDATED = STAMP.strftime("%B %Y")
 
 
-DB_PADS = [(d["slug"], d["key"], {"machines": "Machines by name", "numbers": "The numbers"}[d["key"]]) for d in DATASETS] + [("glossary", "Terms", "Glossary"), ("all", "All", "Everything on one page")]
+DB_PADS = [(d["slug"], d["key"], {"people": "Who's on the rolls", "machines": "Machines by name", "numbers": "The numbers"}[d["key"]]) for d in DATASETS] + [("glossary", "Terms", "Glossary"), ("all", "All", "Everything on one page")]
 
 def hero():
     """The hub's instrument is an open spool box; see app.js."""
@@ -323,7 +327,7 @@ def head(title, desc, path, ld=None, robots="index, follow, max-image-preview:la
 """
 
 
-SISTERS = [("deepdive", "Deepdive", "every deep dive in one pool"), ("slot", "The Slot", "how slot machines work"), ("mirrorball", "The Mirror Ball", "how mirror balls work"), ("encore", "The Encore", "why bands leave and come back"), ("claw", "The Claw", "how claw machines work"), ("photobooth", "The Photo Booth", "how photo booths work"), ("jukebox", "The Jukebox", "who owned the jukebox and who got paid"), ("multiplex", "The Multiplex", "how movies get made and shown"), ("animatronic", "The Animatronic", "who built the robots and why they stopped"), ("organ", "The Organ", "who plays the music at a ballgame"), ("ghostlight", "The Ghost Light", "why theaters are afraid of the dark"), ("announcer", "The Announcer", "the voices of trains, airports and clocks"), ("ringtone", "The Ringtone", "how phones learned to sing"), ("click", "The Click", "who keeps the time"), ("horn", "The Horn", "who honks, and what it means"), ("banned", "Banned in Boston", "strange Massachusetts laws, checked"), ("laugh", "The Laugh", "how laugh tracks and audiences work"), ("countdown", "The Countdown", "why we count backward"), ("jingle", "The Jingle", "how radio jingles work"), ("truck", "The Truck", "how ice cream truck music works"), ("testcard", "The Test Card", "what TV showed when nothing was on"), ("chime", "The Chime", "how short sounds work"), ("library", "The Library", "how library music works"), ("hold", "The Hold", "how hold music works"), ("mic", "The Mic", "how microphones work"), ("fog", "The Fog", "how stage fog and haze work"), ("alarm", "The Alarm", "how cities raise the alarm"), ("rider", "The Rider", "what's really in an artist rider"), ("screen", "The Screen", "how screens and show visuals work"), ("tape", "The Tape", "how magnetic tape works"), ("neon", "The Neon", "how signs light up the world"), ("merch", "The Merch", "the band t-shirt economy"), ("split", "The Split", "how a song gets paid"), ("flyer", "The Flyer", "gig posters and party flyers"), ("stack", "The Stack", "how sound systems work"), ("run", "The Run", "how touring works"), ("exit", "The Exit", "the American highway exit and the strip mall"), ("finale", "The Finale", "how fireworks work"), ("beam", "The Beam", "how lasers work"), ("noise", "The Noise", "every sound in a city"), ("wristband", "The Wristband", "how music festivals work"), ("showfile", "The Show File", "how a dance music show is made"), ("flip", "The Flip", "how sampling works"), ("groove", "The Groove", "how a vinyl record is made"), ("radiowheel", "The Radio Wheel", "every GTA radio station, song and talk show"), ("polo", "Polo", "how Coachella works"), ("lastcall", "Last Call", "how nightlife works"),
+SISTERS = [("deepdive", "Deepdive", "every deep dive in one pool"), ("mirrorball", "The Mirror Ball", "how mirror balls work"), ("slot", "The Slot", "how slot machines work"), ("encore", "The Encore", "why bands leave and come back"), ("claw", "The Claw", "how claw machines work"), ("photobooth", "The Photo Booth", "how photo booths work"), ("jukebox", "The Jukebox", "who owned the jukebox and who got paid"), ("multiplex", "The Multiplex", "how movies get made and shown"), ("animatronic", "The Animatronic", "who built the robots and why they stopped"), ("organ", "The Organ", "who plays the music at a ballgame"), ("ghostlight", "The Ghost Light", "why theaters are afraid of the dark"), ("announcer", "The Announcer", "the voices of trains, airports and clocks"), ("ringtone", "The Ringtone", "how phones learned to sing"), ("click", "The Click", "who keeps the time"), ("horn", "The Horn", "who honks, and what it means"), ("banned", "Banned in Boston", "strange Massachusetts laws, checked"), ("laugh", "The Laugh", "how laugh tracks and audiences work"), ("countdown", "The Countdown", "why we count backward"), ("jingle", "The Jingle", "how radio jingles work"), ("truck", "The Truck", "how ice cream truck music works"), ("testcard", "The Test Card", "what TV showed when nothing was on"), ("chime", "The Chime", "how short sounds work"), ("library", "The Library", "how library music works"), ("hold", "The Hold", "how hold music works"), ("mic", "The Mic", "how microphones work"), ("fog", "The Fog", "how stage fog and haze work"), ("alarm", "The Alarm", "how cities raise the alarm"), ("rider", "The Rider", "what's really in an artist rider"), ("screen", "The Screen", "how screens and show visuals work"), ("tape", "The Tape", "how magnetic tape works"), ("neon", "The Neon", "how signs light up the world"), ("merch", "The Merch", "the band t-shirt economy"), ("split", "The Split", "how a song gets paid"), ("flyer", "The Flyer", "gig posters and party flyers"), ("stack", "The Stack", "how sound systems work"), ("run", "The Run", "how touring works"), ("exit", "The Exit", "the American highway exit and the strip mall"), ("finale", "The Finale", "how fireworks work"), ("beam", "The Beam", "how lasers work"), ("noise", "The Noise", "every sound in a city"), ("wristband", "The Wristband", "how music festivals work"), ("showfile", "The Show File", "how a dance music show is made"), ("flip", "The Flip", "how sampling works"), ("groove", "The Groove", "how a vinyl record is made"), ("radiowheel", "The Radio Wheel", "every GTA radio station, song and talk show"), ("polo", "Polo", "how Coachella works"), ("lastcall", "Last Call", "how nightlife works"),
 
            ("tickets", "The Ticket", "how a concert ticket gets from artist to fan"), ("airwaves", "The Airwaves", "every radio signal over a city"),
            ("streetcode", "Street Code", "every mark on the street"), ("works", "How a City Works", "the systems under every street"),
@@ -418,8 +422,8 @@ def hub():
           '<ol id="fo" hidden></ol><p id="fs" role="status" class="sr"></p><ul id="fn">' + "".join(f'<li><a href="{u_}">{E(t_)}</a></li>' for t_, u_ in seo["noticed"]) + "</ul></section>")
     body = f"""<main id="main" class="hub">
 <section class="hero"><div class="hero-in"><div class="hero-t"><p class="kicker">cold.fyi deep dive No. {NO} · an independent guide</p><h1 class="title">The Player <i>Piano</i></h1>
-<p class="dek">A sheet of punched paper that could play Gershwin. It took over the parlor, went to the Supreme Court, vanished within ten years and turned up again inside your music software.</p>{stats}
-<div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/air/">How it works</a><a href="/court/">The court case</a><a href="/ghosts/">Who's on the rolls</a></div></div>
+<p class="dek">A sheet of punched paper that could play Gershwin. It took over the parlor, went to the Supreme Court, taught Duke Ellington, nearly steered a torpedo, and turned up again inside your music software.</p>{stats}
+<div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/air/">How it works</a><a href="/court/">The court case</a><a href="/people/">Who's on the rolls</a><a href="/own/">Is mine worth anything?</a></div></div>
 <div class="pp"><canvas id="pp-c" width="522" height="372" role="img" aria-label="A punched paper roll passing over a brass bar, with piano keys below it"></canvas><div class="pp-b"><button type="button" id="pp-p" aria-pressed="false">Pump</button><button type="button" id="pp-w">Clean paper</button><button type="button" id="pp-x">Too many hands</button></div><p id="pp-o" role="status">Scott Joplin, 1902. Pump. Or tap the paper to punch a hole.</p></div></div></section>
 {ph}
 <section class="lede col">{home_lede}</section>

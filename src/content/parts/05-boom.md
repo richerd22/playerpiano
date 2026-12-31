@@ -19,7 +19,7 @@ A trade count gives 205,556 for 1923, slightly more.[^ppo-mmd3] One collector wh
 
 ### Why did people want one?
 
-A piano in the parlor meant you'd arrived. Having somebody who could play it took years of lessons, usually a daughter's.[^ppo-ah] The player piano sold you the second part.
+A piano in the parlor meant you'd arrived. The [advertising](/selling/) knew it. Having somebody who could play it took years of lessons, usually a daughter's.[^ppo-ah] The player piano sold you the second part.
 
 It wasn't cheap. A 1922 advertisement has them at $300 to $700, or roughly $4,000 to $9,500 in today's money. Until the mass-produced car, a piano was the most expensive thing a household could buy.[^ppo-jstor]
 

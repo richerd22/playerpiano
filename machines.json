@@ -1,5 +1,21 @@
 [
  {
+  "name": "Welte's orchestrion for the Grand Duke",
+  "year": "1857",
+  "kind": "Orchestrion",
+  "place": "Germany",
+  "detail": "The first big one from the Black Forest firm.",
+  "source_url": "https://www.pianola.org/history/history_orchestrions.cfm"
+ },
+ {
+  "name": "Fourneaux's piano player",
+  "year": "1863",
+  "kind": "Push-up",
+  "place": "France",
+  "detail": "Struck the keys with bellows, but still read from a barrel.",
+  "source_url": "https://www.classiccat.net/iv/pianola.info.php"
+ },
+ {
   "name": "Pianista",
   "year": "1876",
   "kind": "Push-up",
@@ -24,6 +40,14 @@
   "source_url": "https://www.americanheritage.com/day-player-piano"
  },
  {
+  "name": "Aeriol",
+  "year": "1897",
+  "kind": "Player piano",
+  "place": "United States",
+  "detail": "An early built-in player, advertised by Aeolian.",
+  "source_url": "https://www.pianola.org/history/history_inventors.cfm"
+ },
+ {
   "name": "Pianola",
   "year": "1898",
   "kind": "Push-up",
@@ -38,6 +62,14 @@
   "place": "United States",
   "detail": "Electric, 44 notes, one nickel.",
   "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Phonola",
+  "year": "1902",
+  "kind": "Push-up",
+  "place": "Germany",
+  "detail": "Hupfeld's answer to the Pianola.",
+  "source_url": "https://en.wikipedia.org/wiki/Ludwig_Hupfeld"
  },
  {
   "name": "Built-in player piano",
@@ -56,12 +88,36 @@
   "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
  },
  {
+  "name": "Phonoliszt-Violina",
+  "year": "1908",
+  "kind": "Orchestrion",
+  "place": "Germany",
+  "detail": "Three real violins inside a spinning ring of horsehair.",
+  "source_url": "https://www.rickcrandall.net/ultimate-music-collectible-automatic-violin-piano/"
+ },
+ {
+  "name": "Violano-Virtuoso",
+  "year": "1909",
+  "kind": "Orchestrion",
+  "place": "United States",
+  "detail": "Mills Novelty's violin and piano, worked by magnets.",
+  "source_url": "http://douglas-self.com/MUSEUM/COMMS/stringplayer/stringplayer.htm"
+ },
+ {
   "name": "Link coin piano",
   "year": "1910s",
   "kind": "Coin-operated",
   "place": "United States",
   "detail": "Ran on an endless loop of paper.",
   "source_url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "name": "Seeburg H",
+  "year": "1910s",
+  "kind": "Orchestrion",
+  "place": "United States",
+  "detail": "Seven feet tall, with statues.",
+  "source_url": "https://www.collectorsweekly.com/articles/the-ipods-4000-pound-grandfather/"
  },
  {
   "name": "Ampico",

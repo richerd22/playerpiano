@@ -1,272 +1,590 @@
 [
  {
   "n": 1,
-  "key": "ppo-votey",
-  "title": "The Pianola Institute: Edwin Votey, inventor of the Pianola",
-  "url": "https://pianola.org/factsheets/votey.cfm"
+  "key": "ppo-classiccat",
+  "title": "Classic Cat: The pianola and its ancestors",
+  "url": "https://www.classiccat.net/iv/pianola.info.php"
  },
  {
   "n": 2,
-  "key": "ppo-ah",
-  "title": "American Heritage: Day of the player piano",
-  "url": "https://www.americanheritage.com/day-player-piano"
+  "key": "ppo-phantom",
+  "title": "Journal of Musicological Research: Phantom Hands Will Live Forever (2024)",
+  "url": "https://www.tandfonline.com/doi/full/10.1080/01411896.2024.2377823"
  },
  {
   "n": 3,
-  "key": "ppo-wiki",
-  "title": "Wikipedia: Player piano",
-  "url": "https://en.wikipedia.org/wiki/Player_piano"
+  "key": "ppo-amicainst",
+  "title": "AMICA: Instruments",
+  "url": "http://www.amica.dreamhosters.com/?page_id=122"
  },
  {
   "n": 4,
-  "key": "ppo-ah2",
-  "title": "American Heritage: Day of the player piano, on Votey and Aeolian",
-  "url": "https://www.americanheritage.com/node/56067"
+  "key": "ppo-robots",
+  "title": "Ajay Kapur: A History of Robotic Musical Instruments (2005)",
+  "url": "https://www.mistic.ece.uvic.ca/publications/2005_icmc_robot.pdf"
  },
  {
   "n": 5,
-  "key": "ppo-nps",
-  "title": "National Park Service: Player piano",
-  "url": "https://www.nps.gov/jeff/blogs/player-piano.htm"
- },
- {
-  "n": 6,
-  "key": "ppo-illinois",
-  "title": "University of Illinois Library: Types of piano rolls",
-  "url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
- },
- {
-  "n": 7,
-  "key": "ppo-track",
-  "title": "Player-Care: The standard pneumatic tracker",
-  "url": "https://www.player-care.com/standard-tracker.html"
- },
- {
-  "n": 8,
-  "key": "ppo-patent",
-  "title": "US Patent 3,472,110: Player piano",
-  "url": "https://patents.google.com/patent/US3472110"
- },
- {
-  "n": 9,
-  "key": "ppo-midi",
-  "title": "MIDI Association: Player pianos, 1850 to 1930",
-  "url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
- },
- {
-  "n": 10,
-  "key": "ppo-ah3",
-  "title": "American Heritage: Day of the player piano, on roll sizes",
-  "url": "https://www.americanheritage.com/day-player-piano?page=2"
- },
- {
-  "n": 11,
-  "key": "ppo-buffalo",
-  "title": "Buffalo Architecture and History: QRS Music",
-  "url": "https://buffaloah.com/a/niag/1026/1026.html"
- },
- {
-  "n": 12,
-  "key": "ppo-wcook",
-  "title": "Wikipedia: J. Lawrence Cook",
-  "url": "https://en.wikipedia.org/wiki/J._Lawrence_Cook"
- },
- {
-  "n": 13,
-  "key": "ppo-mmdcook",
-  "title": "Mechanical Music Digest: J. Lawrence Cook, piano roll artist",
-  "url": "https://www.mmdigest.com/archives/Digests/199712/1997.12.16.07.html"
- },
- {
-  "n": 14,
-  "key": "ppo-swiss",
-  "title": "Museum of Music Automatons, Seewen: The world of the piano",
-  "url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
- },
- {
-  "n": 15,
-  "key": "ppo-duoart",
-  "title": "The Pianola Institute: The Duo-Art",
-  "url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
- },
- {
-  "n": 16,
-  "key": "ppo-inst",
-  "title": "The Pianola Institute: Reproducing pianos",
-  "url": "https://pianola.org/reproducing/reproducing.cfm"
- },
- {
-  "n": 17,
   "key": "ppo-wroll",
   "title": "Wikipedia: Piano roll",
   "url": "https://en.wikipedia.org/wiki/Piano_roll"
  },
  {
+  "n": 6,
+  "key": "ppo-tnocs",
+  "title": "tnocs: Edwin S. Votey and the player piano",
+  "url": "https://tnocs.com/musical-inventors-part-12-edwin-s-votey-and-the-player-piano/"
+ },
+ {
+  "n": 7,
+  "key": "ppo-mctammany",
+  "title": "Wikipedia: John McTammany",
+  "url": "https://en.wikipedia.org/wiki/John_McTammany"
+ },
+ {
+  "n": 8,
+  "key": "ppo-votey",
+  "title": "The Pianola Institute: Edwin Votey, inventor of the Pianola",
+  "url": "https://pianola.org/factsheets/votey.cfm"
+ },
+ {
+  "n": 9,
+  "key": "ppo-ah",
+  "title": "American Heritage: Day of the player piano",
+  "url": "https://www.americanheritage.com/day-player-piano"
+ },
+ {
+  "n": 10,
+  "key": "ppo-wiki",
+  "title": "Wikipedia: Player piano",
+  "url": "https://en.wikipedia.org/wiki/Player_piano"
+ },
+ {
+  "n": 11,
+  "key": "ppo-ah2",
+  "title": "American Heritage: Day of the player piano, on Votey and Aeolian",
+  "url": "https://www.americanheritage.com/node/56067"
+ },
+ {
+  "n": 12,
+  "key": "ppo-nps",
+  "title": "National Park Service: Player piano",
+  "url": "https://www.nps.gov/jeff/blogs/player-piano.htm"
+ },
+ {
+  "n": 13,
+  "key": "ppo-illinois",
+  "title": "University of Illinois Library: Types of piano rolls",
+  "url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
+ },
+ {
+  "n": 14,
+  "key": "ppo-track",
+  "title": "Player-Care: The standard pneumatic tracker",
+  "url": "https://www.player-care.com/standard-tracker.html"
+ },
+ {
+  "n": 15,
+  "key": "ppo-patent",
+  "title": "US Patent 3,472,110: Player piano",
+  "url": "https://patents.google.com/patent/US3472110"
+ },
+ {
+  "n": 16,
+  "key": "ppo-grove",
+  "title": "Grove Music Online: Aeolian Company",
+  "url": "https://www.oxfordmusiconline.com/grovemusic/display/10.1093/gmo/9781561592630.001.0001/omo-9781561592630-e-4002261114"
+ },
+ {
+  "n": 17,
+  "key": "ppo-inventors",
+  "title": "The Pianola Institute: Inventors",
+  "url": "https://www.pianola.org/history/history_inventors.cfm"
+ },
+ {
   "n": 18,
-  "key": "ppo-interlude",
-  "title": "Interlude: Listening to the past without a record player",
-  "url": "https://interlude.hk/listening-past-without-record-player/"
+  "key": "ppo-peddling",
+  "title": "The Pianola Journal No. 17: Peddling Pianolas (2006)",
+  "url": "https://www.pianola.org/pdfs/Pianola%20Journal%2017%20-%202006hd.pdf"
  },
  {
   "n": 19,
-  "key": "ppo-welte",
-  "title": "The Pianola Institute: The Welte-Mignon",
-  "url": "https://pianola.org/reproducing/reproducing_welte.cfm"
+  "key": "ppo-paderewski",
+  "title": "The Pianola Journal Nos. 21 and 22: Paderewski and the player piano",
+  "url": "https://www.pianola.org/journal/journal_vol21-22.cfm"
  },
  {
   "n": 20,
+  "key": "ppo-probst",
+  "title": "The Journal of Musicology: The Metrostyle and its lines (Cambridge repository)",
+  "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/bbf45fb7-0095-432f-b337-f1afae34aead/content"
+ },
+ {
+  "n": 21,
+  "key": "ppo-mbsi",
+  "title": "Musical Box Society International: Aeolian, Steinway and the Themodist (2020)",
+  "url": "https://mbsi.org/plaintextjournal/volume-66-no-6-november-december-2020/"
+ },
+ {
+  "n": 22,
+  "key": "ppo-adc",
+  "title": "Art Design Cafe: Aeolian Company catalogs and advertisements",
+  "url": "https://www.artdesigncafe.com/aeolian-company-design-history"
+ },
+ {
+  "n": 23,
+  "key": "ppo-dmd",
+  "title": "Digital Media and Design Omeka: Playing like Paderewski",
+  "url": "https://omeka.dmd.zone/s/musikinstrumente_en/page/pianola_musikinstrumente_musikinstrumente"
+ },
+ {
+  "n": 24,
   "key": "ppo-mmdshare",
   "title": "Mechanical Music Digest: Player piano market data, from Craig Roell",
   "url": "https://www.mmdigest.com/Archives/Digests/201003/2010.03.27.04.html"
  },
  {
-  "n": 21,
+  "n": 25,
   "key": "ppo-mmd1",
   "title": "Mechanical Music Digest: Total production of player pianos, US census figures",
   "url": "https://www.mmdigest.com/Archives/Digests/200107/2001.07.11.07.html"
  },
  {
-  "n": 22,
+  "n": 26,
   "key": "ppo-mmd3",
   "title": "Mechanical Music Digest: Player piano production, 1923 to 1935",
   "url": "https://www.mmdigest.com/archives/Digests/200103/2001.03.03.01.html"
  },
  {
-  "n": 23,
+  "n": 27,
   "key": "ppo-jstor",
   "title": "JSTOR Daily: What player pianos meant to American families",
   "url": "https://daily.jstor.org/what-player-pianos-meant-to-american-families"
  },
  {
-  "n": 24,
+  "n": 28,
+  "key": "ppo-midi",
+  "title": "MIDI Association: Player pianos, 1850 to 1930",
+  "url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
+ },
+ {
+  "n": 29,
+  "key": "ppo-ah3",
+  "title": "American Heritage: Day of the player piano, on roll sizes",
+  "url": "https://www.americanheritage.com/day-player-piano?page=2"
+ },
+ {
+  "n": 30,
+  "key": "ppo-buffalo",
+  "title": "Buffalo Architecture and History: QRS Music",
+  "url": "https://buffaloah.com/a/niag/1026/1026.html"
+ },
+ {
+  "n": 31,
+  "key": "ppo-wcook",
+  "title": "Wikipedia: J. Lawrence Cook",
+  "url": "https://en.wikipedia.org/wiki/J._Lawrence_Cook"
+ },
+ {
+  "n": 32,
+  "key": "ppo-mmdcook",
+  "title": "Mechanical Music Digest: J. Lawrence Cook, piano roll artist",
+  "url": "https://www.mmdigest.com/archives/Digests/199712/1997.12.16.07.html"
+ },
+ {
+  "n": 33,
+  "key": "ppo-swiss",
+  "title": "Museum of Music Automatons, Seewen: The world of the piano",
+  "url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
+ },
+ {
+  "n": 34,
+  "key": "ppo-duoart",
+  "title": "The Pianola Institute: The Duo-Art",
+  "url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
+ },
+ {
+  "n": 35,
+  "key": "ppo-inst",
+  "title": "The Pianola Institute: Reproducing pianos",
+  "url": "https://pianola.org/reproducing/reproducing.cfm"
+ },
+ {
+  "n": 36,
+  "key": "ppo-interlude",
+  "title": "Interlude: Listening to the past without a record player",
+  "url": "https://interlude.hk/listening-past-without-record-player/"
+ },
+ {
+  "n": 37,
+  "key": "ppo-welte",
+  "title": "The Pianola Institute: The Welte-Mignon",
+  "url": "https://pianola.org/reproducing/reproducing_welte.cfm"
+ },
+ {
+  "n": 38,
+  "key": "ppo-prodigy",
+  "title": "American Heritage: Player-piano prodigy (1994)",
+  "url": "https://www.americanheritage.com/player-piano-prodigy"
+ },
+ {
+  "n": 39,
+  "key": "ppo-timegershwin",
+  "title": "Time: Gershwin, by George",
+  "url": "https://time.com/archive/6724646/gershwin-by-george/"
+ },
+ {
+  "n": 40,
+  "key": "ppo-liner",
+  "title": "Album Liner Notes: The Piano Rolls, Vol. 2",
+  "url": "http://albumlinernotes.com/The_Piano_Rolls__Vol_2.html"
+ },
+ {
+  "n": 41,
+  "key": "ppo-gpg",
+  "title": "Wikipedia: Gershwin Plays Gershwin, The Piano Rolls",
+  "url": "https://en.wikipedia.org/wiki/Gershwin_Plays_Gershwin:_The_Piano_Rolls"
+ },
+ {
+  "n": 42,
+  "key": "ppo-freelib",
+  "title": "Free Library of Philadelphia: Gershwin plays Gershwin",
+  "url": "https://catalog.freelibrary.org/Record/1834003"
+ },
+ {
+  "n": 43,
+  "key": "ppo-jazzprofiles",
+  "title": "JazzProfiles: James P. Johnson",
+  "url": "https://jazzprofiles.com/profile/james-p-johnson/"
+ },
+ {
+  "n": 44,
+  "key": "ppo-ragpiano",
+  "title": "RagPiano: James Price Johnson",
+  "url": "http://ragpiano.com/comps/jjohnson.shtml"
+ },
+ {
+  "n": 45,
+  "key": "ppo-syncopated",
+  "title": "The Syncopated Times: The genius of James P. Johnson",
+  "url": "https://syncopatedtimes.com/speakeasies-to-symphonies-the-genius-of-james-p-johnson/"
+ },
+ {
+  "n": 46,
+  "key": "ppo-riverwalk",
+  "title": "Riverwalk Jazz, Stanford: Runnin' Wild",
+  "url": "https://riverwalkjazz.stanford.edu/program/runnin-wild-biography-james-p-johnson"
+ },
+ {
+  "n": 47,
+  "key": "ppo-smalls",
+  "title": "Smalls Live: James P. Johnson",
+  "url": "https://www.smallslive.com/artists/1082-james-price-johnson/"
+ },
+ {
+  "n": 48,
+  "key": "ppo-smithsousa",
+  "title": "Smithsonian Magazine: Sousa feared the menace of mechanical music",
+  "url": "https://www.smithsonianmag.com/smart-news/john-philip-sousa-feared-menace-mechanical-music-180967063/"
+ },
+ {
+  "n": 49,
+  "key": "ppo-3quarks",
+  "title": "3 Quarks Daily: Separated by more than a century, two musicians share a complaint",
+  "url": "https://3quarksdaily.com/3quarksdaily/2024/07/separated-by-more-than-a-century-two-musicians-share-a-complaint.html"
+ },
+ {
+  "n": 50,
+  "key": "ppo-musicologynow",
+  "title": "Musicology Now: Weighing in on copyright",
+  "url": "https://musicologynow.org/weighing-in-on-copyright/"
+ },
+ {
+  "n": 51,
+  "key": "ppo-cambsousa",
+  "title": "Patrick Warfield: John Philip Sousa and \"The Menace of Mechanical Music\"",
+  "url": "https://www.cambridge.org/core/journals/journal-of-the-society-for-american-music/article/abs/john-philip-sousa-and-the-menace-of-mechanical-music/A9E621587BE7580ABD73AEF64D4B2DC8"
+ },
+ {
+  "n": 52,
+  "key": "ppo-drum",
+  "title": "Patrick Warfield's article, open copy at the University of Maryland",
+  "url": "https://drum.lib.umd.edu/bitstream/handle/1903/12871/11b.%20JSAM.pdf;jsessionid=3FC455C606623AF8509F2066DB85E403?sequence=1"
+ },
+ {
+  "n": 53,
   "key": "ppo-cambridge",
   "title": "David C. Paul: Piano rolls and White-Smith v. Apollo (Journal of the Society for American Music, 2024)",
   "url": "https://www.cambridge.org/core/product/CA31391A2210F395B34202885DF6285C/core-reader"
  },
  {
-  "n": 25,
+  "n": 54,
   "key": "ppo-wsmith",
   "title": "Wikipedia: White-Smith Music Publishing Co. v. Apollo Co.",
   "url": "https://en.wikipedia.org/wiki/White-Smith_Music_Publishing_Co._v._Apollo_Co."
  },
  {
-  "n": 26,
+  "n": 55,
   "key": "ppo-gwu",
   "title": "George Washington University Law School: White-Smith v. Apollo",
   "url": "https://blogs.law.gwu.edu/mcir/?p=5658"
  },
  {
-  "n": 27,
+  "n": 56,
   "key": "ppo-diaz",
   "title": "Gerardo Con Diaz: Encoding Music (Case Western Reserve Law Review, 2020)",
   "url": "https://core.ac.uk/download/482043789.pdf"
  },
  {
-  "n": 28,
+  "n": 57,
+  "key": "ppo-orch",
+  "title": "The Pianola Institute: Orchestrions",
+  "url": "https://www.pianola.org/history/history_orchestrions.cfm"
+ },
+ {
+  "n": 58,
+  "key": "ppo-cw",
+  "title": "Collectors Weekly: The iPod's 4,000-pound grandfather",
+  "url": "https://www.collectorsweekly.com/articles/the-ipods-4000-pound-grandfather/"
+ },
+ {
+  "n": 59,
+  "key": "ppo-crandviolin",
+  "title": "Rick Crandall: Hupfeld Phonoliszt-Violina",
+  "url": "https://www.rickcrandall.net/ultimate-music-collectible-automatic-violin-piano/"
+ },
+ {
+  "n": 60,
+  "key": "ppo-dself",
+  "title": "Douglas Self: Mechanical string players",
+  "url": "http://douglas-self.com/MUSEUM/COMMS/stringplayer/stringplayer.htm"
+ },
+ {
+  "n": 61,
+  "key": "ppo-seewenguide",
+  "title": "Museum of Music Automatons, Seewen: Magic Piano tour guide",
+  "url": "https://www.musikautomaten.ch/dam/mma/en/dokumente/mma/fuehrung-magic-piano.pdf.download.pdf/F%C3%BChrung%20MAGIC%20PIANO%20-%20SELBSTSPIELENDE%20WUNDER.pdf"
+ },
+ {
+  "n": 62,
+  "key": "ppo-patteson",
+  "title": "Thomas Patteson: Player Piano (Oxford Handbooks)",
+  "url": "https://www.thomaspatteson.com/uploads/7/3/8/8/7388316/player_piano.pdf"
+ },
+ {
+  "n": 63,
+  "key": "ppo-etude",
+  "title": "Wikipedia: Etude pour pianola",
+  "url": "https://en.wikipedia.org/wiki/%C3%89tude_pour_pianola"
+ },
+ {
+  "n": 64,
+  "key": "ppo-konz",
+  "title": "Player Piano Konzerte: The repertoire",
+  "url": "https://www.playerpianokonzerte.de/Das_Repertoire.htm"
+ },
+ {
+  "n": 65,
+  "key": "ppo-ircamant",
+  "title": "IRCAM: Survey of works by George Antheil",
+  "url": "https://medias.ircam.fr/en/composer/george-antheil/workcourse"
+ },
+ {
+  "n": 66,
+  "key": "ppo-balletwiki",
+  "title": "Wikipedia: Ballet Mecanique",
+  "url": "https://en.wikipedia.org//wiki/Ballet_Mecanique"
+ },
+ {
+  "n": 67,
+  "key": "ppo-perc",
+  "title": "Wikipedia: Percussion ensemble",
+  "url": "https://en.wikipedia.org/wiki/Percussion_ensemble"
+ },
+ {
+  "n": 68,
+  "key": "ppo-bmop",
+  "title": "Boston Modern Orchestra Project: Ballet Mecanique, original version",
+  "url": "https://bmop.org/wp-content/uploads/2025/02/1033-anthiel-booklet.pdf"
+ },
+ {
+  "n": 69,
+  "key": "ppo-classant",
+  "title": "BBC Music Magazine: George Antheil",
+  "url": "https://classical-music.com/features/articles/george-antheil"
+ },
+ {
+  "n": 70,
+  "key": "ppo-gnss",
+  "title": "Inside GNSS: Player pianos, sex appeal and patent 2,292,387",
+  "url": "https://insidegnss.com/player-pianos-sex-appeal-and-patent-2292387/"
+ },
+ {
+  "n": 71,
+  "key": "ppo-mte",
+  "title": "Make Tech Easier: Frequency hopping and the Navy",
+  "url": "https://maketecheasier.com/mte-when-the-u-s-military-finally-deployed-frequency-hopping-spread-spectrum-on-navy/"
+ },
+ {
+  "n": 72,
+  "key": "ppo-siinv",
+  "title": "Smithsonian Lemelson Center: A movie star, some player pianos, and torpedoes",
+  "url": "https://invention.si.edu/invention-stories/movie-star-some-player-pianos-and-torpedoes"
+ },
+ {
+  "n": 73,
+  "key": "ppo-techradar",
+  "title": "TechRadar: Hedy Lamarr and frequency hopping",
+  "url": "https://www.techradar.com/pro/today-i-learned-hollywood-actress-hedy-lamarr-helped-invent-the-tech-behind-wi-fi-and-bluetooth"
+ },
+ {
+  "n": 74,
   "key": "ppo-mmd2",
   "title": "Mechanical Music Digest: Demise of the player piano",
   "url": "https://www.mmdigest.com/Archives/Digests/200104/2001.04.12.04.html"
  },
  {
-  "n": 29,
+  "n": 75,
   "key": "ppo-berkeley",
   "title": "California Magazine: Player pianos and parlor tricks",
   "url": "https://alumni.berkeley.edu/california-magazine/march-april-2007-centennial-edition/player-pianos-and-parlor-tricks"
  },
  {
-  "n": 30,
+  "n": 76,
   "key": "ppo-ircam",
   "title": "IRCAM: Conlon Nancarrow",
   "url": "https://brahms.ircam.fr/conlon-nancarrow"
  },
  {
-  "n": 31,
+  "n": 77,
   "key": "ppo-nyrb",
   "title": "The New York Review: The prince of the player piano (2015)",
   "url": "https://www.nybooks.com/online/2015/06/24/nancarrow-prince-player-piano/"
  },
  {
-  "n": 32,
+  "n": 78,
   "key": "ppo-wstudies",
   "title": "Wikipedia: Studies for Player Piano",
   "url": "https://en.wikipedia.org/wiki/Studies_for_Player_Piano_(Nancarrow)"
  },
  {
-  "n": 33,
+  "n": 79,
   "key": "ppo-mto",
   "title": "Music Theory Online: Nancarrow's Study No. 47 (2014)",
   "url": "https://www.mtosmt.org/issues/mto.14.20.1/mto.14.20.1.bugallo.php"
  },
  {
-  "n": 34,
+  "n": 80,
   "key": "ppo-muse",
   "title": "Leonardo Music Journal: Transcoding Nancarrow (2017)",
   "url": "https://muse.jhu.edu/article/679694"
  },
  {
-  "n": 35,
-  "key": "ppo-midicomp",
-  "title": "Music Theory Online: Nancarrow for Disklavier and synthesizers (2014)",
-  "url": "https://www.mtosmt.org/issues/mto.14.20.1/mto.14.20.1.willey.php"
- },
- {
-  "n": 36,
-  "key": "ppo-wdisk",
-  "title": "Wikipedia: Disklavier",
-  "url": "https://en.wikipedia.org/wiki/Disklavier"
- },
- {
-  "n": 37,
-  "key": "ppo-stanford1",
-  "title": "Stanford CCRMA: The Player Piano Project",
-  "url": "https://ccrma.stanford.edu/~kittyshi/pianoroll/pianoroll.html"
- },
- {
-  "n": 38,
-  "key": "ppo-stanford2",
-  "title": "Stanford Libraries: Piano rolls, bridging technology and musical expression (2026)",
-  "url": "https://library.stanford.edu/news/piano-rolls-bridging-technology-and-musical-expression"
- },
- {
-  "n": 39,
-  "key": "ppo-ismir",
-  "title": "ISMIR: Modeling and digitizing reproducing piano rolls (2017)",
-  "url": "https://archives.ismir.net/ismir2017/paper/000025.pdf"
- },
- {
-  "n": 40,
-  "key": "ppo-midi2",
-  "title": "MIDI Association: Player pianos, Nancarrow and black MIDI",
-  "url": "https://midi.org/?p=120"
- },
- {
-  "n": 41,
+  "n": 81,
   "key": "ppo-btpm",
   "title": "WBFO: Bob Berkman, the player piano and QRS (2019)",
   "url": "https://www.btpm.org/arts-culture/2019-08-23/a-buffalo-love-story-bob-berkman-the-player-piano-and-qrs-music-rolls-video"
  },
  {
-  "n": 42,
+  "n": 82,
   "key": "ppo-wqrs",
   "title": "Wikipedia: QRS Music Technologies",
   "url": "https://en.wikipedia.org/wiki/QRS_Music_Technologies"
  },
  {
-  "n": 43,
+  "n": 83,
   "key": "ppo-mmdlast",
   "title": "Mechanical Music Digest: The last roll at QRS, from the Buffalo News (2009)",
   "url": "https://mmdigest.com/Archives/Digests/200901/2009.01.03.03.html"
  },
  {
-  "n": 44,
+  "n": 84,
   "key": "ppo-voa",
   "title": "Voice of America: Good-bye to a nostalgic musical artifact",
   "url": "https://www.voanews.com/a/good-bye-to-a-nostalgic-musical-artifact-96905194/162305.html"
  },
  {
-  "n": 45,
+  "n": 85,
   "key": "ppo-mmdthen",
   "title": "Mechanical Music Digest: QRS then and now (2020)",
   "url": "https://www.mmdigest.com/Archives/Digests/202006/2020.06.15.03.html"
+ },
+ {
+  "n": 86,
+  "key": "ppo-midicomp",
+  "title": "Music Theory Online: Nancarrow for Disklavier and synthesizers (2014)",
+  "url": "https://www.mtosmt.org/issues/mto.14.20.1/mto.14.20.1.willey.php"
+ },
+ {
+  "n": 87,
+  "key": "ppo-wdisk",
+  "title": "Wikipedia: Disklavier",
+  "url": "https://en.wikipedia.org/wiki/Disklavier"
+ },
+ {
+  "n": 88,
+  "key": "ppo-stanford1",
+  "title": "Stanford CCRMA: The Player Piano Project",
+  "url": "https://ccrma.stanford.edu/~kittyshi/pianoroll/pianoroll.html"
+ },
+ {
+  "n": 89,
+  "key": "ppo-stanford2",
+  "title": "Stanford Libraries: Piano rolls, bridging technology and musical expression (2026)",
+  "url": "https://library.stanford.edu/news/piano-rolls-bridging-technology-and-musical-expression"
+ },
+ {
+  "n": 90,
+  "key": "ppo-ismir",
+  "title": "ISMIR: Modeling and digitizing reproducing piano rolls (2017)",
+  "url": "https://archives.ismir.net/ismir2017/paper/000025.pdf"
+ },
+ {
+  "n": 91,
+  "key": "ppo-midi2",
+  "title": "MIDI Association: Player pianos, Nancarrow and black MIDI",
+  "url": "https://midi.org/?p=120"
+ },
+ {
+  "n": 92,
+  "key": "ppo-amicafaq",
+  "title": "AMICA: Frequently asked questions",
+  "url": "https://www.amica.org/faqs.htm"
+ },
+ {
+  "n": 93,
+  "key": "ppo-values",
+  "title": "Player-Care: Player piano values",
+  "url": "https://www.player-care.com/values.html"
+ },
+ {
+  "n": 94,
+  "key": "ppo-ukrest",
+  "title": "Pianola Restoration (UK): General notes and costs",
+  "url": "https://pianolarestoration.co.uk/restoration/"
+ },
+ {
+  "n": 95,
+  "key": "ppo-cooper",
+  "title": "Cooper Piano: Issues in player piano restoration",
+  "url": "https://cooperpiano.com/issues-player-piano-restoration/"
+ },
+ {
+  "n": 96,
+  "key": "ppo-ptg",
+  "title": "Piano Technicians Guild, Seattle: Player pianos (2014)",
+  "url": "https://seattleptg.org/wp-content/uploads/2024/06/PlayerPianos.pdf"
+ },
+ {
+  "n": 97,
+  "key": "ppo-pianoworld",
+  "title": "Piano World: Buying a player piano",
+  "url": "https://forums.pianoworld.com/ubbthreads.php/topics/1786367/buying-a-player-piano.html"
+ },
+ {
+  "n": 98,
+  "key": "ppo-gifted",
+  "title": "Gifted Strings: A guide to player piano repair",
+  "url": "https://giftedstringsmusic.com/restoring-the-roll-a-diy-guide-to-player-piano-repair/"
  }
 ]

@@ -18,6 +18,12 @@
   "source_url": "https://archives.ismir.net/ismir2017/paper/000025.pdf"
  },
  {
+  "term": "Barrel piano",
+  "definition": "A piano played by pins on a turning cylinder.",
+  "section": "before",
+  "source_url": "https://www.classiccat.net/iv/pianola.info.php"
+ },
+ {
   "term": "Black MIDI",
   "definition": "Music with so many notes that the screen turns solid black.",
   "section": "midi",
@@ -36,16 +42,34 @@
   "source_url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
  },
  {
+  "term": "Frequency hopping",
+  "definition": "Changing radio frequency over and over so a signal can't be jammed.",
+  "section": "torpedo",
+  "source_url": "https://invention.si.edu/invention-stories/movie-star-some-player-pianos-and-torpedoes"
+ },
+ {
   "term": "Hand-played roll",
   "definition": "A roll cut from the marks made by a pianist at a marking piano.",
   "section": "rolls",
   "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
  },
  {
+  "term": "Jacquard loom",
+  "definition": "A loom that wove patterns from punched cards.",
+  "section": "before",
+  "source_url": "https://www.tandfonline.com/doi/full/10.1080/01411896.2024.2377823"
+ },
+ {
   "term": "Marking piano",
   "definition": "A piano that drew a line on moving paper for each key pressed.",
   "section": "rolls",
   "source_url": "https://buffaloah.com/a/niag/1026/1026.html"
+ },
+ {
+  "term": "Metrostyle",
+  "definition": "A line printed on a roll to guide the tempo.",
+  "section": "selling",
+  "source_url": "https://www.pianola.org/journal/journal_vol21-22.cfm"
  },
  {
   "term": "MIDI",
@@ -64,6 +88,12 @@
   "definition": "An automatic instrument that imitates a band.",
   "section": "nickel",
   "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
+ },
+ {
+  "term": "Overdubbing",
+  "definition": "Adding a second performance on top of the first.",
+  "section": "gershwin",
+  "source_url": "https://en.wikipedia.org/wiki/Gershwin_Plays_Gershwin:_The_Piano_Rolls"
  },
  {
   "term": "Piano player",
@@ -106,6 +136,18 @@
   "definition": "A player piano that also reproduces a pianist's loudness and pedaling.",
   "section": "ghosts",
   "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
+ },
+ {
+  "term": "Stride piano",
+  "definition": "A Harlem style from the 1920s, with a leaping left hand.",
+  "section": "harlem",
+  "source_url": "https://syncopatedtimes.com/speakeasies-to-symphonies-the-genius-of-james-p-johnson/"
+ },
+ {
+  "term": "Themodist",
+  "definition": "A device that made chosen notes louder.",
+  "section": "selling",
+  "source_url": "https://mbsi.org/plaintextjournal/volume-66-no-6-november-december-2020/"
  },
  {
   "term": "Tracker bar",

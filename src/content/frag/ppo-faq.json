@@ -58,5 +58,30 @@
   "q": "Can I hear old piano rolls online?",
   "a": "Yes. Stanford University has scanned many and made them playable in a browser.",
   "section": "midi"
+ },
+ {
+  "q": "What is an old player piano worth?",
+  "a": "Often a few hundred dollars. The collectors' group AMICA gives $200 to $2,000 for an ordinary unrestored one.",
+  "section": "own"
+ },
+ {
+  "q": "How much does it cost to restore a player piano?",
+  "a": "Thousands. One US dealer puts a full job at $14,000 to $16,000, and says you'd get back about 35 cents on the dollar.",
+  "section": "own"
+ },
+ {
+  "q": "How did Duke Ellington learn from piano rolls?",
+  "a": "He slowed the machine down and put his fingers on the keys as they sank.",
+  "section": "harlem"
+ },
+ {
+  "q": "What did Hedy Lamarr have to do with player pianos?",
+  "a": "She and George Antheil patented a jam-proof torpedo guidance system that used two matching piano rolls.",
+  "section": "torpedo"
+ },
+ {
+  "q": "What was the Menace of Mechanical Music?",
+  "a": "A 1906 article by John Philip Sousa attacking player pianos and phonographs, and part of his campaign to get composers paid.",
+  "section": "sousa"
  }
 ]

@@ -6,4 +6,4 @@
     PLAYERPIANO_OUT=. python3 src/og.py <source count>
 
 Footnotes are `[^key]` in the parts; keys map to URLs in `content/frag/*-sources.tsv`.
-Datasets (`*-machines.json`, `*-numbers.json`) become /machines/ and /numbers/, each also published as JSON.\nThe hub's spool box lives in `app.js` and `style.css` (`.pp`). Sound starts only after a click.\n`og.py` needs Pillow.\n
+Datasets (`*-machines.json`, `*-numbers.json`) (and `*-people.json`) become /machines/, /people/ and /numbers/, each also published as JSON.\nThe hub's spool box lives in `app.js` and `style.css` (`.pp`). Sound starts only after a click.\n`og.py` needs Pillow.\n

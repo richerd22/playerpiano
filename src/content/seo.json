@@ -47,7 +47,16 @@
   "nancarrow": "Conlon Nancarrow and the player piano studies",
   "midi": "Why music software has a piano roll",
   "last": "Are piano rolls still made? QRS and the last roll",
-  "odd": "Player piano facts: the Arctic, Mark Twain and a CD changer for paper"
+  "odd": "Player piano facts: the Arctic, Mark Twain and a CD changer for paper",
+  "before": "Before the piano roll: barrels, looms and Fourneaux",
+  "selling": "The Metrostyle, the Themodist and how the Pianola was sold",
+  "gershwin": "Gershwin's piano rolls: how he made them, and why four hands",
+  "harlem": "How Duke Ellington and Fats Waller learned from piano rolls",
+  "sousa": "Sousa and \"The Menace of Mechanical Music,\" explained",
+  "violin": "Orchestrions and self-playing violins: how they worked",
+  "impossible": "Music written for player piano: Stravinsky and Antheil",
+  "torpedo": "Hedy Lamarr, George Antheil and the piano roll torpedo",
+  "own": "Player piano value, restoration cost and what to check"
  },
  "noticed": [
   [
@@ -101,6 +110,30 @@
   [
    "The screen went solid black with notes",
    "/midi/#what-is-black-midi"
+  ],
+  [
+   "Somebody's giving one away for free",
+   "/own/#what-is-an-old-player-piano-worth"
+  ],
+  [
+   "The keys are slow and it takes a lot of pedaling",
+   "/own/#why-did-it-stop-working"
+  ],
+  [
+   "There's a wavy red line down the paper",
+   "/selling/#what-was-the-metrostyle"
+  ],
+  [
+   "A violin was playing and nobody was holding it",
+   "/violin/#how-did-a-machine-play-a-real-violin"
+  ],
+  [
+   "It sounds like four hands",
+   "/gershwin/#why-do-gershwin-s-rolls-sound-like-two-people"
+  ],
+  [
+   "Hedy Lamarr invented what?",
+   "/torpedo/#did-hedy-lamarr-invent-something-using-a-player-piano"
   ]
  ],
  "aliases": {
@@ -119,6 +152,14 @@
   "did-the-1929-crash-kill-the-player-piano": "depression stock market",
   "what-does-a-player-piano-have-to-do-with-flight-simulators": "link trainer pilot",
   "why-is-it-called-a-piano-roll-in-music-software": "daw piano roll view fl studio logic grid",
-  "how-popular-were-player-pianos": "how many sold sales figures"
+  "how-popular-were-player-pianos": "how many sold sales figures",
+  "what-is-an-old-player-piano-worth": "value price sell worth antique",
+  "how-much-does-it-cost-to-restore-a-player-piano": "repair restoration cost rebuild",
+  "did-hedy-lamarr-invent-something-using-a-player-piano": "hedy lamarr wifi bluetooth frequency hopping",
+  "what-did-john-philip-sousa-say-about-player-pianos": "menace mechanical music sousa",
+  "what-is-an-orchestrion": "orchestrion band box",
+  "where-did-the-idea-of-punched-paper-come-from": "jacquard loom punch card history",
+  "what-is-ballet-m-canique": "antheil ballet mecanique propellers",
+  "how-did-duke-ellington-learn-carolina-shout": "ellington waller learned stride"
  }
 }
