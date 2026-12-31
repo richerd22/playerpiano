@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the player piano: how a roll of punched paper plays a piano, the Pianola craze, reproducing pianos, the Supreme Court case behind songwriters' royalties, Conlon Nancarrow, and the last piano roll.
 
-Independent cited field guide, 7,483 words, 103 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
+Independent cited field guide, 7,556 words, 104 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
 
 ## Sections
 - [Before the paper](https://playerpiano.cold.fyi/before/): Machines were playing music long before the piano roll. They did it with pins on a barrel, which meant a machine knew a few tunes and that was it. The leap was borrowed from weaving: put the music on paper, and one machine can play anything.

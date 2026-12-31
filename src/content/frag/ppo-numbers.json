@@ -286,5 +286,21 @@
   "figure": "About half",
   "detail": "",
   "source_url": "https://www.pianobuyer.com/post/steinway-spirio"
+ },
+ {
+  "name": "Hours to rebuild a player mechanism",
+  "year": "2014",
+  "kind": "Money",
+  "figure": "40 to 60",
+  "detail": "At the least, says one technician.",
+  "source_url": "https://seattleptg.org/wp-content/uploads/2024/06/PlayerPianos.pdf"
+ },
+ {
+  "name": "Materials and tools for a first home rebuild",
+  "year": "2020",
+  "kind": "Money",
+  "figure": "About $1,400",
+  "detail": "One owner's receipts.",
+  "source_url": "https://www.pianola.ca/?p=827"
  }
 ]

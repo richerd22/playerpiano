@@ -240,12 +240,28 @@
   "source_url": "https://en.wikipedia.org/wiki/QRS_Music_Technologies"
  },
  {
+  "name": "Hours to rebuild a player mechanism",
+  "year": "2014",
+  "kind": "Money",
+  "figure": "40 to 60",
+  "detail": "At the least, says one technician.",
+  "source_url": "https://seattleptg.org/wp-content/uploads/2024/06/PlayerPianos.pdf"
+ },
+ {
   "name": "Loudness levels on a Steinway Spirio",
   "year": "2015",
   "kind": "Machines",
   "figure": "1,020",
   "detail": "The maker's figure.",
   "source_url": "https://www.steinway.com/news/press-releases/steinway-sons-announces-steinway-spirio-a-new-high-resolution-player-piano-system"
+ },
+ {
+  "name": "Materials and tools for a first home rebuild",
+  "year": "2020",
+  "kind": "Money",
+  "figure": "About $1,400",
+  "detail": "One owner's receipts.",
+  "source_url": "https://www.pianola.ca/?p=827"
  },
  {
   "name": "Spirio's share of Steinway's piano sales",

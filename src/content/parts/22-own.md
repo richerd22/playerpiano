@@ -37,6 +37,12 @@ Some makers used lead tubing instead. It rots from the inside, and shows it with
 - **Has anyone rebuilt it in the last 30 years?** That's the one to want.[^ppo-pianoworld]
 - **How will it get home?** A player weighs more than the same piano without the works. Hire people who move pianos.
 
+### How long does a rebuild take?
+
+One piano technician tells his trade to plan on 40 to 60 hours for the player alone, at the least.[^ppo-ptg] A home rebuilder who kept his receipts got to about $1,400 in materials and tools for a first one, before anything went wrong.[^ppo-diy]
+
+He also learned the thing everybody learns: they can't be patched. Fix one leak, and the air finds the next.[^ppo-ptg]
+
 ### Can you fix one yourself?
 
 Some of it. Changing the rubber tubes and cleaning lint out of the tracker bar are within reach of a patient person. Rebuilding the whole row of bellows is a long job, best learned from somebody.[^ppo-gifted]
