@@ -2,16 +2,18 @@
 
 > An independent, cited guide to the player piano: how a roll of punched paper plays a piano, the Pianola craze, reproducing pianos, the Supreme Court case behind songwriters' royalties, Conlon Nancarrow, and the last piano roll.
 
-Independent cited field guide, 7,556 words, 104 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
+Independent cited field guide, 8,209 words, 114 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
 
 ## Sections
 - [Before the paper](https://playerpiano.cold.fyi/before/): Machines were playing music long before the piano roll. They did it with pins on a barrel, which meant a machine knew a few tunes and that was it. The leap was borrowed from weaving: put the music on paper, and one machine can play anything.
 - [The thing on wheels](https://playerpiano.cold.fyi/pianola/): The first successful player piano wasn't a piano. It was a cabinet you rolled up to one, with a row of wooden fingers that pressed the keys. Its inventor built it at home in Detroit in 1895. An advertising department made it a household word.
 - [How it works](https://playerpiano.cold.fyi/air/): It runs on suction. Pumping the pedals pulls air out of the machine. A hole in the paper lets a little air back in, at one spot, and that puff is enough to collapse a tiny bellows and pull down a key.
 - [Let Paderewski teach you](https://playerpiano.cold.fyi/selling/): The Pianola was sold with a promise: you, tonight, could play like a master. Aeolian printed the instructions right on the paper, as a wavy red line to follow with a lever. Then it got the masters to sign letters saying it worked.
+- [The lady in the advertisement](https://playerpiano.cold.fyi/women/): Playing the piano had been a job for daughters. The player piano was sold as the end of all that practice, and the advertisements couldn't decide who should be sitting at it.
 - [The boom](https://playerpiano.cold.fyi/boom/): Player pianos went from about a tenth of American piano sales in 1909 to half in 1919. In the best year, 1923, about 200,000 were sold. For a while the most advanced machine in an ordinary house was the piano.
 - [The rolls](https://playerpiano.cold.fyi/rolls/): A roll is a computer program on paper. Some were laid out from sheet music, some were played by hand, and one man made more of them than anybody could count, under several names. Until 1908 a roll made for one brand might not fit another.
 - [The ghost in the good one](https://playerpiano.cold.fyi/ghosts/): An ordinary roll knew which notes to play. A reproducing piano also knew how hard. From 1904 it could play back a particular pianist's performance, touch and all, and Rachmaninoff, Gershwin, Grieg and Debussy all sat down and recorded for it.
+- [Rachmaninoff in the room](https://playerpiano.cold.fyi/rach/): Sergei Rachmaninoff made 35 piano rolls between 1919 and 1929. He also made records of most of the same pieces. So for once you can check the machine against the man.
 - [Gershwin's four hands](https://playerpiano.cold.fyi/gershwin/): George Gershwin learned the piano by putting his fingers on keys that were already moving. Ten years later he was making rolls for a living, under several names. Seventy years after that, his rolls were played on a computer-driven piano and sold as a new record.
 - [Slowed down, in Harlem](https://playerpiano.cold.fyi/harlem/): For a young pianist in the 1920s, the roll was a teacher you could slow down. Duke Ellington and Fats Waller both learned the hardest piece in New York by laying their fingers on the sinking keys.
 - [The March King objects](https://playerpiano.cold.fyi/sousa/): In 1906 the most famous composer in America wrote a magazine article saying that machines would ruin music. It's often quoted as a grumpy man being wrong about the future. He was also a composer who wasn't being paid.
@@ -40,6 +42,7 @@ Independent cited field guide, 7,556 words, 104 sources, updated December 2026. 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://trailer.cold.fyi/ - The Trailer: how movie trailers work
 - https://slot.cold.fyi/ - The Slot: how slot machines work
 - https://encore.cold.fyi/ - The Encore: why bands leave and come back
 - https://claw.cold.fyi/ - The Claw: how claw machines work

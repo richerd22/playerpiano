@@ -214,5 +214,29 @@
   "answer": 2,
   "why": "That's a buyer's guide's estimate.",
   "section": "spirio"
+ },
+ {
+  "q": "How many rolls did Rachmaninoff make for Ampico?",
+  "options": [
+   "None",
+   "5",
+   "35",
+   "350"
+  ],
+  "answer": 2,
+  "why": "Over 10 years.",
+  "section": "rach"
+ },
+ {
+  "q": "What changed in player piano advertising after the first few years?",
+  "options": [
+   "It got shorter",
+   "It said you would play, not the machine",
+   "It was in color",
+   "It stopped"
+  ],
+  "answer": 1,
+  "why": "People didn't want to be replaced.",
+  "section": "women"
  }
 ]

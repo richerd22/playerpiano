@@ -58,7 +58,9 @@
   "torpedo": "Hedy Lamarr, George Antheil and the piano roll torpedo",
   "own": "Player piano value, restoration cost and what to check",
   "fiction": "Why is there a player piano in Westworld? Vonnegut and after",
-  "spirio": "Steinway Spirio: what it is, and how it compares with old rolls"
+  "spirio": "Steinway Spirio: what it is, and how it compares with old rolls",
+  "women": "Who player pianos were for: women, men and the advertisements",
+  "rach": "Rachmaninoff's piano rolls: 35 of them, and how accurate they are"
  },
  "noticed": [
   [
@@ -144,10 +146,18 @@
   [
    "There's a new Steinway playing itself in the store",
    "/spirio/#what-is-a-steinway-spirio"
+  ],
+  [
+   "She's always the one sitting at it in the old ads",
+   "/women/#who-was-the-player-piano-for"
+  ],
+  [
+   "Rachmaninoff playing, with no hiss",
+   "/rach/#did-rachmaninoff-record-piano-rolls"
   ]
  ],
  "aliases": {
-  "how-does-a-player-piano-work": "mechanism pneumatic bellows suction self playing piano",
+  "how-does-a-player-piano-work": "mechanism pneumatic bellows suction self playing piano how does it work mechanism",
   "what-is-the-tracker-bar": "brass bar holes tracking",
   "who-invented-the-player-piano": "inventor votey",
   "what-were-word-rolls": "lyrics karaoke sing along",
@@ -173,6 +183,11 @@
   "how-did-duke-ellington-learn-carolina-shout": "ellington waller learned stride",
   "why-is-there-a-player-piano-in-westworld": "tv show saloon hbo",
   "what-is-a-steinway-spirio": "new modern self playing piano",
-  "how-long-does-a-rebuild-take": "restore hours diy time"
+  "how-long-does-a-rebuild-take": "restore hours diy time",
+  "did-rachmaninoff-record-piano-rolls": "rachmaninov ampico recording rachmaninoff",
+  "who-was-the-player-piano-for": "women wife housewife advertising ads gender",
+  "do-they-still-make-player-pianos": "disklavier yamaha modern new",
+  "why-did-player-pianos-disappear": "radio killed phonograph",
+  "who-was-j-lawrence-cook": "fats waller fake arranger"
  }
 }

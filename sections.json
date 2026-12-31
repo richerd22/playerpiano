@@ -66,6 +66,21 @@
  },
  {
   "n": 5,
+  "slug": "women",
+  "title": "The lady in the advertisement",
+  "short": "Playing the piano had been a job for daughters. The player piano was sold as the end of all that practice, and the advertisements couldn't decide who should be sitting at it.",
+  "url": "https://playerpiano.cold.fyi/women/",
+  "words": 342,
+  "sources": [
+   24,
+   25,
+   26,
+   27,
+   28
+  ]
+ },
+ {
+  "n": 6,
   "slug": "boom",
   "title": "The boom",
   "short": "Player pianos went from about a tenth of American piano sales in 1909 to half in 1919. In the best year, 1923, about 200,000 were sold. For a while the most advanced machine in an ordinary house was the piano.",
@@ -73,24 +88,6 @@
   "words": 255,
   "sources": [
    9,
-   24,
-   25,
-   26,
-   27
-  ]
- },
- {
-  "n": 6,
-  "slug": "rolls",
-  "title": "The rolls",
-  "short": "A roll is a computer program on paper. Some were laid out from sheet music, some were played by hand, and one man made more of them than anybody could count, under several names. Until 1908 a roll made for one brand might not fit another.",
-  "url": "https://playerpiano.cold.fyi/rolls/",
-  "words": 384,
-  "sources": [
-   9,
-   10,
-   13,
-   28,
    29,
    30,
    31,
@@ -99,14 +96,14 @@
  },
  {
   "n": 7,
-  "slug": "ghosts",
-  "title": "The ghost in the good one",
-  "short": "An ordinary roll knew which notes to play. A reproducing piano also knew how hard. From 1904 it could play back a particular pianist's performance, touch and all, and Rachmaninoff, Gershwin, Grieg and Debussy all sat down and recorded for it.",
-  "url": "https://playerpiano.cold.fyi/ghosts/",
-  "words": 305,
+  "slug": "rolls",
+  "title": "The rolls",
+  "short": "A roll is a computer program on paper. Some were laid out from sheet music, some were played by hand, and one man made more of them than anybody could count, under several names. Until 1908 a roll made for one brand might not fit another.",
+  "url": "https://playerpiano.cold.fyi/rolls/",
+  "words": 384,
   "sources": [
-   5,
    9,
+   10,
    13,
    33,
    34,
@@ -117,12 +114,15 @@
  },
  {
   "n": 8,
-  "slug": "gershwin",
-  "title": "Gershwin's four hands",
-  "short": "George Gershwin learned the piano by putting his fingers on keys that were already moving. Ten years later he was making rolls for a living, under several names. Seventy years after that, his rolls were played on a computer-driven piano and sold as a new record.",
-  "url": "https://playerpiano.cold.fyi/gershwin/",
-  "words": 316,
+  "slug": "ghosts",
+  "title": "The ghost in the good one",
+  "short": "An ordinary roll knew which notes to play. A reproducing piano also knew how hard. From 1904 it could play back a particular pianist's performance, touch and all, and Rachmaninoff, Gershwin, Grieg and Debussy all sat down and recorded for it.",
+  "url": "https://playerpiano.cold.fyi/ghosts/",
+  "words": 305,
   "sources": [
+   5,
+   9,
+   13,
    38,
    39,
    40,
@@ -132,11 +132,11 @@
  },
  {
   "n": 9,
-  "slug": "harlem",
-  "title": "Slowed down, in Harlem",
-  "short": "For a young pianist in the 1920s, the roll was a teacher you could slow down. Duke Ellington and Fats Waller both learned the hardest piece in New York by laying their fingers on the sinking keys.",
-  "url": "https://playerpiano.cold.fyi/harlem/",
-  "words": 367,
+  "slug": "rach",
+  "title": "Rachmaninoff in the room",
+  "short": "Sergei Rachmaninoff made 35 piano rolls between 1919 and 1929. He also made records of most of the same pieces. So for once you can check the machine against the man.",
+  "url": "https://playerpiano.cold.fyi/rach/",
+  "words": 306,
   "sources": [
    43,
    44,
@@ -147,11 +147,11 @@
  },
  {
   "n": 10,
-  "slug": "sousa",
-  "title": "The March King objects",
-  "short": "In 1906 the most famous composer in America wrote a magazine article saying that machines would ruin music. It's often quoted as a grumpy man being wrong about the future. He was also a composer who wasn't being paid.",
-  "url": "https://playerpiano.cold.fyi/sousa/",
-  "words": 360,
+  "slug": "gershwin",
+  "title": "Gershwin's four hands",
+  "short": "George Gershwin learned the piano by putting his fingers on keys that were already moving. Ten years later he was making rolls for a living, under several names. Seventy years after that, his rolls were played on a computer-driven piano and sold as a new record.",
+  "url": "https://playerpiano.cold.fyi/gershwin/",
+  "words": 316,
   "sources": [
    48,
    49,
@@ -162,20 +162,50 @@
  },
  {
   "n": 11,
+  "slug": "harlem",
+  "title": "Slowed down, in Harlem",
+  "short": "For a young pianist in the 1920s, the roll was a teacher you could slow down. Duke Ellington and Fats Waller both learned the hardest piece in New York by laying their fingers on the sinking keys.",
+  "url": "https://playerpiano.cold.fyi/harlem/",
+  "words": 367,
+  "sources": [
+   53,
+   54,
+   55,
+   56,
+   57
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "sousa",
+  "title": "The March King objects",
+  "short": "In 1906 the most famous composer in America wrote a magazine article saying that machines would ruin music. It's often quoted as a grumpy man being wrong about the future. He was also a composer who wasn't being paid.",
+  "url": "https://playerpiano.cold.fyi/sousa/",
+  "words": 360,
+  "sources": [
+   58,
+   59,
+   60,
+   61,
+   62
+  ]
+ },
+ {
+  "n": 13,
   "slug": "court",
   "title": "The holes go to court",
   "short": "In 1908 the Supreme Court decided that a piano roll wasn't a copy of a song, because a person couldn't read it. Roll companies owed composers nothing. Congress reversed that the following year, and the fix it invented still pays songwriters today.",
   "url": "https://playerpiano.cold.fyi/court/",
   "words": 360,
   "sources": [
-   53,
-   54,
-   55,
-   56
+   63,
+   64,
+   65,
+   66
   ]
  },
  {
-  "n": 12,
+  "n": 14,
   "slug": "nickel",
   "title": "A nickel in the piano",
   "short": "Before the jukebox there was a piano with a coin slot. It played in public rooms, sometimes with drums and a violin inside. And one man connected with them went on to build the first famous flight simulator.",
@@ -186,54 +216,54 @@
   ]
  },
  {
-  "n": 13,
+  "n": 15,
   "slug": "violin",
   "title": "The violin that played itself",
   "short": "Once a machine could play the piano, somebody was going to try the violin. Two companies got it to work. One stood three real violins inside a spinning ring of horsehair. The other did it with magnets.",
   "url": "https://playerpiano.cold.fyi/violin/",
   "words": 402,
   "sources": [
-   57,
-   58,
-   59,
-   60,
-   61
+   67,
+   68,
+   69,
+   70,
+   71
   ]
  },
  {
-  "n": 14,
+  "n": 16,
   "slug": "impossible",
   "title": "Music for no hands",
   "short": "Some composers looked at the player piano and saw a second-rate pianist. Others saw a machine with 88 fingers and no fear. One of them asked for 16 at once, plus airplane propellers.",
   "url": "https://playerpiano.cold.fyi/impossible/",
   "words": 388,
   "sources": [
-   62,
-   63,
-   64,
-   65,
-   66,
-   67,
-   68,
-   69
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79
   ]
  },
  {
-  "n": 15,
+  "n": 17,
   "slug": "torpedo",
   "title": "The movie star and the torpedo",
   "short": "In 1942 a Hollywood star and the composer of *Ballet Mécanique* patented a way to stop an enemy from jamming a radio-controlled torpedo. Two player piano rolls, one on the ship and one in the torpedo, would keep both hopping between 88 frequencies in step.",
   "url": "https://playerpiano.cold.fyi/torpedo/",
   "words": 311,
   "sources": [
-   70,
-   71,
-   72,
-   73
+   80,
+   81,
+   82,
+   83
   ]
  },
  {
-  "n": 16,
+  "n": 18,
   "slug": "crash",
   "title": "What killed it",
   "short": "Not the crash of 1929. By the time the stock market fell, player piano sales had already dropped 81 percent. Radio had arrived, records had started to sound good, and fashion had moved on.",
@@ -243,97 +273,67 @@
    9,
    10,
    11,
-   25,
-   26,
-   74
+   30,
+   31,
+   84
   ]
  },
  {
-  "n": 17,
+  "n": 19,
   "slug": "nancarrow",
   "title": "The man who wrote for nobody's hands",
   "short": "Conlon Nancarrow lived in Mexico City and spent about 40 years writing piano music that no pianist could play. He punched the rolls himself.",
   "url": "https://playerpiano.cold.fyi/nancarrow/",
   "words": 301,
   "sources": [
-   75,
-   76,
-   77,
-   78,
-   79,
-   80
+   85,
+   86,
+   87,
+   88,
+   89,
+   90
   ]
  },
  {
-  "n": 18,
+  "n": 20,
   "slug": "last",
   "title": "The last roll",
   "short": "The last piano roll has been announced more than once. QRS, of Buffalo, stopped mass production at noon on December 31, 2008. Then, more quietly, somebody there kept punching.",
   "url": "https://playerpiano.cold.fyi/last/",
   "words": 210,
   "sources": [
-   81,
-   82,
-   83,
-   84,
-   85
+   91,
+   92,
+   93,
+   94,
+   95
   ]
  },
  {
-  "n": 19,
+  "n": 21,
   "slug": "midi",
   "title": "The piano roll on your screen",
   "short": "Open any music software and there's a grid: a keyboard down the side, colored bars for the notes, time running across. It's called the piano roll, and it is one, turned sideways.",
   "url": "https://playerpiano.cold.fyi/midi/",
   "words": 298,
   "sources": [
-   28,
-   86,
-   87,
-   88,
-   89,
-   90,
-   91
+   33,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101
   ]
  },
  {
-  "n": 20,
+  "n": 22,
   "slug": "fiction",
   "title": "The piano in the story",
   "short": "Whenever a writer wants to show a world that runs without people, somebody walks into a room and the piano is playing itself. Kurt Vonnegut built a novel on it in 1952. *Westworld* put one in the saloon.",
   "url": "https://playerpiano.cold.fyi/fiction/",
   "words": 304,
   "sources": [
-   92,
-   93,
-   94
-  ]
- },
- {
-  "n": 21,
-  "slug": "spirio",
-  "title": "The new ones",
-  "short": "Steinway once made pianos to hold [Aeolian's roll machinery](/ghosts/). In 2015 it brought out a self-playing piano of its own, run from a tablet. About half the pianos it sells now can play themselves.",
-  "url": "https://playerpiano.cold.fyi/spirio/",
-  "words": 212,
-  "sources": [
-   95,
-   96
-  ]
- },
- {
-  "n": 22,
-  "slug": "own",
-  "title": "The free one on the curb",
-  "short": "People give player pianos away all the time. The piano is free. The piano movers aren't, and neither is the hundred-year-old rubber inside. Fixing one up usually costs more than it will ever be worth, and people do it anyway.",
-  "url": "https://playerpiano.cold.fyi/own/",
-  "words": 538,
-  "sources": [
-   97,
-   98,
-   99,
-   100,
-   101,
    102,
    103,
    104
@@ -341,6 +341,36 @@
  },
  {
   "n": 23,
+  "slug": "spirio",
+  "title": "The new ones",
+  "short": "Steinway once made pianos to hold [Aeolian's roll machinery](/ghosts/). In 2015 it brought out a self-playing piano of its own, run from a tablet. About half the pianos it sells now can play themselves.",
+  "url": "https://playerpiano.cold.fyi/spirio/",
+  "words": 212,
+  "sources": [
+   105,
+   106
+  ]
+ },
+ {
+  "n": 24,
+  "slug": "own",
+  "title": "The free one on the curb",
+  "short": "People give player pianos away all the time. The piano is free. The piano movers aren't, and neither is the hundred-year-old rubber inside. Fixing one up usually costs more than it will ever be worth, and people do it anyway.",
+  "url": "https://playerpiano.cold.fyi/own/",
+  "words": 543,
+  "sources": [
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ]
+ },
+ {
+  "n": 25,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "One went to the Arctic. Mark Twain owned the bigger version. And in 1891 a Texas newspaper liked the idea because the cook could now entertain the guests.",
@@ -349,7 +379,7 @@
   "sources": [
    9,
    11,
-   27
+   32
   ]
  }
 ]

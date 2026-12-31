@@ -42,6 +42,13 @@
   "source_url": "https://www.americanheritage.com/day-player-piano"
  },
  {
+  "date": "1898-05-01",
+  "label": "This will play your piano",
+  "detail": "The first player piano advertisement in The New York Times.",
+  "era": "Cabinet",
+  "source_url": "https://ecommons.cornell.edu/server/api/core/bitstreams/6fd8f223-cb2b-4e12-a906-f78436401927/content"
+ },
+ {
   "date": "1900",
   "label": "QRS",
   "detail": "The roll company is founded.",
@@ -166,6 +173,13 @@
   "detail": "Players reach about half of American piano sales.",
   "era": "Boom",
   "source_url": "https://www.mmdigest.com/Archives/Digests/201003/2010.03.27.04.html"
+ },
+ {
+  "date": "1919-03-17",
+  "label": "Rachmaninoff",
+  "detail": "Cuts nine rolls in his first Ampico session.",
+  "era": "Reproducing",
+  "source_url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ucin1227105259&disposition=inline"
  },
  {
   "date": "1921",

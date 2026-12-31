@@ -41,7 +41,7 @@ Some makers used lead tubing instead. It rots from the inside, and shows it with
 
 One piano technician tells his trade to plan on 40 to 60 hours for the player alone, at the least.[^ppo-ptg] A home rebuilder who kept his receipts got to about $1,400 in materials and tools for a first one, before anything went wrong.[^ppo-diy]
 
-He also learned the thing everybody learns: they can't be patched. Fix one leak, and the air finds the next.[^ppo-ptg]
+The technician's other warning is that a player can't just be patched. The rubber all went in at once, and it all goes at once.[^ppo-ptg]
 
 ### Can you fix one yourself?
 
