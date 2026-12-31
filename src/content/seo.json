@@ -56,7 +56,9 @@
   "violin": "Orchestrions and self-playing violins: how they worked",
   "impossible": "Music written for player piano: Stravinsky and Antheil",
   "torpedo": "Hedy Lamarr, George Antheil and the piano roll torpedo",
-  "own": "Player piano value, restoration cost and what to check"
+  "own": "Player piano value, restoration cost and what to check",
+  "fiction": "Why is there a player piano in Westworld? Vonnegut and after",
+  "spirio": "Steinway Spirio: what it is, and how it compares with old rolls"
  },
  "noticed": [
   [
@@ -134,6 +136,14 @@
   [
    "Hedy Lamarr invented what?",
    "/torpedo/#did-hedy-lamarr-invent-something-using-a-player-piano"
+  ],
+  [
+   "The saloon piano was playing a rock song",
+   "/fiction/#why-is-there-a-player-piano-in-westworld"
+  ],
+  [
+   "There's a new Steinway playing itself in the store",
+   "/spirio/#what-is-a-steinway-spirio"
   ]
  ],
  "aliases": {
@@ -160,6 +170,8 @@
   "what-is-an-orchestrion": "orchestrion band box",
   "where-did-the-idea-of-punched-paper-come-from": "jacquard loom punch card history",
   "what-is-ballet-m-canique": "antheil ballet mecanique propellers",
-  "how-did-duke-ellington-learn-carolina-shout": "ellington waller learned stride"
+  "how-did-duke-ellington-learn-carolina-shout": "ellington waller learned stride",
+  "why-is-there-a-player-piano-in-westworld": "tv show saloon hbo",
+  "what-is-a-steinway-spirio": "new modern self playing piano"
  }
 }

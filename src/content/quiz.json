@@ -190,5 +190,29 @@
   "answer": 1,
   "why": "The violins leaned into it.",
   "section": "violin"
+ },
+ {
+  "q": "Whose first novel is called Player Piano?",
+  "options": [
+   "John Steinbeck",
+   "Kurt Vonnegut",
+   "Ray Bradbury",
+   "Mark Twain"
+  ],
+  "answer": 1,
+  "why": "It came out in 1952.",
+  "section": "fiction"
+ },
+ {
+  "q": "How much of Steinway's piano business is now self-playing?",
+  "options": [
+   "None",
+   "About a tenth",
+   "About half",
+   "All of it"
+  ],
+  "answer": 2,
+  "why": "That's a buyer's guide's estimate.",
+  "section": "spirio"
  }
 ]

@@ -238,6 +238,13 @@
   "source_url": "https://brahms.ircam.fr/conlon-nancarrow"
  },
  {
+  "date": "1952-08-18",
+  "label": "Player Piano, the novel",
+  "detail": "Kurt Vonnegut's first book.",
+  "era": "Afterlife",
+  "source_url": "https://en.wikipedia.org/wiki/Player_Piano_(novel)"
+ },
+ {
   "date": "1966",
   "label": "To Buffalo",
   "detail": "QRS moves.",
@@ -257,6 +264,20 @@
   "detail": "QRS stops mass production at noon.",
   "era": "Afterlife",
   "source_url": "https://mmdigest.com/Archives/Digests/200901/2009.01.03.03.html"
+ },
+ {
+  "date": "2015-03",
+  "label": "Spirio",
+  "detail": "Steinway launches a self-playing piano of its own.",
+  "era": "Afterlife",
+  "source_url": "https://www.steinway.com/news/press-releases/steinway-sons-announces-steinway-spirio-a-new-high-resolution-player-piano-system"
+ },
+ {
+  "date": "2016",
+  "label": "Westworld",
+  "detail": "A player piano sits in the saloon.",
+  "era": "Afterlife",
+  "source_url": "https://theconversation.com/westworlds-player-piano-is-the-great-character-that-keeps-getting-overlooked-95238"
  },
  {
   "date": "2019-11",

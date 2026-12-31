@@ -152,6 +152,14 @@
   "source_url": "https://en.wikipedia.org/wiki/Disklavier"
  },
  {
+  "name": "Steinway Spirio",
+  "year": "2015",
+  "kind": "Digital",
+  "place": "United States",
+  "detail": "Plays from a library of performances. A recording version followed in 2019.",
+  "source_url": "https://www.steinway.com/news/press-releases/steinway-sons-announces-steinway-spirio-a-new-high-resolution-player-piano-system"
+ },
+ {
   "name": "Pianolatron",
   "year": "2026",
   "kind": "Software",

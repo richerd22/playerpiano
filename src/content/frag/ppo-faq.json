@@ -83,5 +83,15 @@
   "q": "What was the Menace of Mechanical Music?",
   "a": "A 1906 article by John Philip Sousa attacking player pianos and phonographs, and part of his campaign to get composers paid.",
   "section": "sousa"
+ },
+ {
+  "q": "What is a Steinway Spirio?",
+  "a": "A Steinway piano that plays itself from a library of recorded performances. It came out in 2015.",
+  "section": "spirio"
+ },
+ {
+  "q": "Why is there a player piano in Westworld?",
+  "a": "One of the creators has called it a nod to Kurt Vonnegut's novel Player Piano.",
+  "section": "fiction"
  }
 ]

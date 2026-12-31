@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the player piano: how a roll of punched paper plays a piano, the Pianola craze, reproducing pianos, the Supreme Court case behind songwriters' royalties, Conlon Nancarrow, and the last piano roll.
 
-Independent cited field guide, 6,967 words, 98 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
+Independent cited field guide, 7,483 words, 103 sources, updated December 2026. Independent. Not affiliated with any piano maker, roll company, museum or software maker. General information.
 
 ## Sections
 - [Before the paper](https://playerpiano.cold.fyi/before/): Machines were playing music long before the piano roll. They did it with pins on a barrel, which meant a machine knew a few tunes and that was it. The leap was borrowed from weaving: put the music on paper, and one machine can play anything.
@@ -24,6 +24,8 @@ Independent cited field guide, 6,967 words, 98 sources, updated December 2026. I
 - [The man who wrote for nobody's hands](https://playerpiano.cold.fyi/nancarrow/): Conlon Nancarrow lived in Mexico City and spent about 40 years writing piano music that no pianist could play. He punched the rolls himself.
 - [The last roll](https://playerpiano.cold.fyi/last/): The last piano roll has been announced more than once. QRS, of Buffalo, stopped mass production at noon on December 31, 2008. Then, more quietly, somebody there kept punching.
 - [The piano roll on your screen](https://playerpiano.cold.fyi/midi/): Open any music software and there's a grid: a keyboard down the side, colored bars for the notes, time running across. It's called the piano roll, and it is one, turned sideways.
+- [The piano in the story](https://playerpiano.cold.fyi/fiction/): Whenever a writer wants to show a world that runs without people, somebody walks into a room and the piano is playing itself. Kurt Vonnegut built a novel on it in 1952. *Westworld* put one in the saloon.
+- [The new ones](https://playerpiano.cold.fyi/spirio/): Steinway once made pianos to hold [Aeolian's roll machinery](/ghosts/). In 2015 it brought out a self-playing piano of its own, run from a tablet. About half the pianos it sells now can play themselves.
 - [The free one on the curb](https://playerpiano.cold.fyi/own/): People give player pianos away all the time. The piano is free. The piano movers aren't, and neither is the hundred-year-old rubber inside. Fixing one up usually costs more than it will ever be worth, and people do it anyway.
 - [The odd stuff](https://playerpiano.cold.fyi/odd/): One went to the Arctic. Mark Twain owned the bigger version. And in 1891 a Texas newspaper liked the idea because the cook could now entertain the guests.
 
