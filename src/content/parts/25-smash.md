@@ -1,0 +1,27 @@
+## How they died
+
+**The short version:** Most player pianos weren't lost to fire or flood. Somebody took the works out. After that, a good many of the pianos were sawed down, chopped up, or smashed with sledgehammers for fun.
+
+### What share of them survived?
+
+Nobody knows. There's a figure for one country. In Canada, most of the mechanisms had worn out by the 1950s, and about 80 percent of the pianos were turned back into ordinary ones.[^ppo-canenc]
+
+<figure class="fig"><svg viewBox="0 0 640 262" role="img" aria-label="Ten upright pianos in two rows. Eight have an empty space where the player was. Two still have it."><rect x="72" y="14" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="67" y="50" width="60" height="9" fill="currentColor"/><rect x="85" y="22" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="180" y="14" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="175" y="50" width="60" height="9" fill="currentColor"/><rect x="193" y="22" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="288" y="14" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="283" y="50" width="60" height="9" fill="currentColor"/><rect x="301" y="22" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="396" y="14" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="391" y="50" width="60" height="9" fill="currentColor"/><rect x="409" y="22" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="504" y="14" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="499" y="50" width="60" height="9" fill="currentColor"/><rect x="517" y="22" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="72" y="106" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="67" y="142" width="60" height="9" fill="currentColor"/><rect x="85" y="114" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="180" y="106" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="175" y="142" width="60" height="9" fill="currentColor"/><rect x="193" y="114" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="288" y="106" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="283" y="142" width="60" height="9" fill="currentColor"/><rect x="301" y="114" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><rect x="396" y="106" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="391" y="142" width="60" height="9" fill="currentColor"/><rect x="409" y="114" width="24" height="20" fill="var(--red)" stroke="currentColor" stroke-width="2"/><rect x="504" y="106" width="50" height="64" fill="var(--paper2)" stroke="currentColor" stroke-width="2.5"/><rect x="499" y="142" width="60" height="9" fill="currentColor"/><rect x="517" y="114" width="24" height="20" fill="var(--red)" stroke="currentColor" stroke-width="2"/><g><rect x="72" y="212" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/><text x="106" y="228">Works removed</text><rect x="350" y="212" width="24" height="20" fill="var(--red)" stroke="currentColor" stroke-width="2"/><text x="384" y="228">Still a player</text></g></svg><figcaption>Canada, as the Canadian Encyclopedia has it. The rest of the world left no count.</figcaption></figure>
+
+It made sense at the time. The rubber had [perished all at once](/own/#why-did-it-stop-working), nobody was making parts, and there was a perfectly good piano in the way.
+
+### What was "restyling"?
+
+Cutting a tall old upright down to look modern. In the 1940s and 1950s, shops lowered the case and put a mirror or a new front on it. A technician whose father did the job in Nashville says that the old pianos cost them nothing. People paid to have them taken away. About half were players, and his father called them monsters.[^ppo-restyle]
+
+### Did people really smash pianos for fun?
+
+They did. It was a British fad first and then an American one. Teams with sledgehammers raced to reduce a piano to pieces small enough to pass through a hole.[^ppo-mefismash] A British collector remembers it as a Cub Scout activity, with an old car tire for the hole.[^ppo-dyersmash] In America it was a thing that colleges did in the late 1960s.[^ppo-filardo]
+
+One student looked inside a piano that was waiting its turn, saw that the player was still in there, and rescued it.[^ppo-filardo]
+
+Guinness has since retired the record.[^ppo-mefismash]
+
+### Why so many pianos?
+
+Because America had made [more than 300,000 a year](/boom/#how-popular-were-player-pianos), and they last. A piano can't be put out with the trash. By 1950 there were millions of them with nobody to play them, in houses with a television where the piano used to be. They're still being given away, [for the same reasons](/own/).

@@ -28,6 +28,13 @@
   "source_url": "https://www.americanheritage.com/day-player-piano"
  },
  {
+  "date": "1893",
+  "label": "At the World's Fair",
+  "detail": "Votey shows a small pipe organ that plays from a roll.",
+  "era": "Before",
+  "source_url": "https://voxhumanajournal.com/hummel2019.html"
+ },
+ {
   "date": "1895",
   "label": "Votey's workshop",
   "detail": "A working machine in Detroit.",
@@ -82,6 +89,13 @@
   "detail": "Welte and Bockisch file their reproducing piano patent.",
   "era": "Reproducing",
   "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
+ },
+ {
+  "date": "1905",
+  "label": "La Garriga",
+  "detail": "Spain gets a roll factory.",
+  "era": "Rolls",
+  "source_url": "https://ddd.uab.cat/pub/caplli/2019/337213/jacguezar_a2019p56.pdf"
  },
  {
   "date": "1906",
@@ -140,6 +154,13 @@
   "source_url": "https://buffaloah.com/a/niag/1026/1026.html"
  },
  {
+  "date": "1912",
+  "label": "The Fotoplayer",
+  "detail": "A player piano for silent films goes into production.",
+  "era": "Boom",
+  "source_url": "https://en.wikipedia.org/wiki/American_Fotoplayer"
+ },
+ {
   "date": "1914-03",
   "label": "Duo-Art",
   "detail": "Aeolian's reproducing piano goes on sale.",
@@ -175,6 +196,13 @@
   "source_url": "https://www.mmdigest.com/Archives/Digests/201003/2010.03.27.04.html"
  },
  {
+  "date": "1919",
+  "label": "Mastertouch",
+  "detail": "Sydney gets one too.",
+  "era": "Rolls",
+  "source_url": "https://dictionaryofsydney.org/index.php/organisation/mastertouch_piano_roll_company"
+ },
+ {
   "date": "1919-03-17",
   "label": "Rachmaninoff",
   "detail": "Cuts nine rolls in his first Ampico session.",
@@ -187,6 +215,13 @@
   "detail": "J. Lawrence Cook joins QRS.",
   "era": "Rolls",
   "source_url": "https://www.mmdigest.com/archives/Digests/199712/1997.12.16.07.html"
+ },
+ {
+  "date": "1922",
+  "label": "Jimmy Blythe",
+  "detail": "Starts cutting rolls in Chicago.",
+  "era": "Rolls",
+  "source_url": "https://en.wikipedia.org/wiki/Jimmy_Blythe"
  },
  {
   "date": "1922-12-07",
@@ -259,6 +294,13 @@
   "source_url": "https://en.wikipedia.org/wiki/Player_Piano_(novel)"
  },
  {
+  "date": "1957",
+  "label": "The comeback",
+  "detail": "New player pianos go on sale, in a smaller size.",
+  "era": "Afterlife",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/201206/2012.06.27.07.html"
+ },
+ {
   "date": "1966",
   "label": "To Buffalo",
   "detail": "QRS moves.",
@@ -271,6 +313,27 @@
   "detail": "Yamaha's digital player goes on sale in the US.",
   "era": "Afterlife",
   "source_url": "https://en.wikipedia.org/wiki/Disklavier"
+ },
+ {
+  "date": "1989",
+  "label": "The kit",
+  "detail": "QRS sells a system that makes an ordinary piano play itself.",
+  "era": "Afterlife",
+  "source_url": "https://ww1.namm.org/node/46265"
+ },
+ {
+  "date": "2005-07-01",
+  "label": "Sydney stops",
+  "detail": "Mastertouch closes after 86 years.",
+  "era": "Afterlife",
+  "source_url": "https://dictionaryofsydney.org/index.php/organisation/mastertouch_piano_roll_company"
+ },
+ {
+  "date": "2006-09",
+  "label": "Gould, again",
+  "detail": "A piano in Toronto plays his 1955 Bach.",
+  "era": "Afterlife",
+  "source_url": "https://playbill.com/article/disklavier-recreates-glenn-goulds-goldbergs-in-new-york"
  },
  {
   "date": "2008-12-31",

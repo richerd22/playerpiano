@@ -238,5 +238,29 @@
   "answer": 1,
   "why": "People didn't want to be replaced.",
   "section": "women"
+ },
+ {
+  "q": "Why do people remember player pianos in Westerns?",
+  "options": [
+   "Every saloon had one",
+   "Player pianos were used on the soundtracks",
+   "John Wayne owned one",
+   "They came with the railroad"
+  ],
+  "answer": 1,
+  "why": "Heard but not seen, as one saloon pianist puts it.",
+  "section": "western"
+ },
+ {
+  "q": "What was a cow-tail?",
+  "options": [
+   "A pedal",
+   "A kind of roll",
+   "A bass string",
+   "A cord that set off a sound effect"
+  ],
+  "answer": 3,
+  "why": "You pulled it when somebody got shot on screen.",
+  "section": "photoplayer"
  }
 ]

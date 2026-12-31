@@ -98,5 +98,30 @@
   "q": "Did Rachmaninoff make piano rolls?",
   "a": "Yes, 35 of them for Ampico between 1919 and 1929.",
   "section": "rach"
+ },
+ {
+  "q": "Did Old West saloons have player pianos?",
+  "a": "Not in the period that Westerns are set in. The first Pianola went on sale in 1898.",
+  "section": "western"
+ },
+ {
+  "q": "What are old piano rolls worth?",
+  "a": "Usually a few dollars. Reproducing rolls, coin piano rolls and some foreign-language ones can be worth more.",
+  "section": "attic"
+ },
+ {
+  "q": "Can you turn a normal piano into a player piano?",
+  "a": "Yes, most good ones. An installer fits a rail of electromagnets under the keys.",
+  "section": "convert"
+ },
+ {
+  "q": "What is a photoplayer?",
+  "a": "A player piano with organ pipes, drums and sound effects, built for silent movie theaters.",
+  "section": "photoplayer"
+ },
+ {
+  "q": "Are player pianos from the 1960s any good?",
+  "a": "They're smaller and simpler than the old ones, and many still work. They were made for the rec room.",
+  "section": "comeback"
  }
 ]

@@ -10,7 +10,7 @@ Because it does a person's job and leaves the person out. The book, published on
 
 It's a nod to Vonnegut, by the account of one of the show's creators.[^ppo-convo] The show is about machines following a script who start to wonder about it, and there's a machine in the corner following a script.
 
-It's also a joke. The town is meant to be the Old West, and the piano plays rock songs written a century too late. Ramin Djawadi, the composer, arranged them.[^ppo-convo] A saloon of that date wouldn't have had [a player piano](/before/) either.
+It's also a joke. The town is meant to be the Old West, and the piano plays rock songs written a century too late. Ramin Djawadi, the composer, arranged them.[^ppo-convo] A saloon of that date wouldn't have had [a player piano](/western/) either.
 
 ### Who was the writer obsessed with player pianos?
 

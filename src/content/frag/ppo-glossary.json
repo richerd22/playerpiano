@@ -1,53 +1,5 @@
 [
  {
-  "term": "Player piano",
-  "definition": "A piano with a built-in mechanism that plays from a punched paper roll.",
-  "section": "pianola",
-  "source_url": "https://www.americanheritage.com/day-player-piano"
- },
- {
-  "term": "Pianola",
-  "definition": "Aeolian's brand name for its piano-playing cabinet, later used for any player piano.",
-  "section": "pianola",
-  "source_url": "https://www.americanheritage.com/node/56067"
- },
- {
-  "term": "Piano player",
-  "definition": "A cabinet wheeled up to an ordinary piano to press its keys. Also called a push-up.",
-  "section": "pianola",
-  "source_url": "https://www.americanheritage.com/node/56067"
- },
- {
-  "term": "Tracker bar",
-  "definition": "The metal bar with one hole per note that the paper roll passes over.",
-  "section": "air",
-  "source_url": "https://en.wikipedia.org/wiki/Player_piano"
- },
- {
-  "term": "Pneumatic",
-  "definition": "A small bellows that collapses to work a key.",
-  "section": "air",
-  "source_url": "https://en.wikipedia.org/wiki/Player_piano"
- },
- {
-  "term": "Tracking device",
-  "definition": "A mechanism that keeps the paper lined up with the tracker bar.",
-  "section": "air",
-  "source_url": "https://www.player-care.com/standard-tracker.html"
- },
- {
-  "term": "Player pianist",
-  "definition": "Somebody skilled at shaping a performance with the pedals and levers.",
-  "section": "air",
-  "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
- },
- {
-  "term": "Piano roll",
-  "definition": "A long sheet of paper with holes for notes. Also the note grid in music software.",
-  "section": "rolls",
-  "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
- },
- {
   "term": "65-note roll",
   "definition": "An early format covering 65 of the piano's 88 notes.",
   "section": "rolls",
@@ -60,10 +12,64 @@
   "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
  },
  {
+  "term": "Ampico",
+  "definition": "An American reproducing system.",
+  "section": "ghosts",
+  "source_url": "https://archives.ismir.net/ismir2017/paper/000025.pdf"
+ },
+ {
+  "term": "Barrel piano",
+  "definition": "A piano played by pins on a turning cylinder.",
+  "section": "before",
+  "source_url": "https://www.classiccat.net/iv/pianola.info.php"
+ },
+ {
+  "term": "Black MIDI",
+  "definition": "Music with so many notes that the screen turns solid black.",
+  "section": "midi",
+  "source_url": "https://midi.org/?p=120"
+ },
+ {
+  "term": "Compulsory license",
+  "definition": "A right to record a song for a fixed fee once it has been released with permission.",
+  "section": "court",
+  "source_url": "https://blogs.law.gwu.edu/mcir/?p=5658"
+ },
+ {
+  "term": "Cow-tail",
+  "definition": "A cord on a photoplayer that set off a sound effect.",
+  "section": "photoplayer",
+  "source_url": "https://en.wikipedia.org/wiki/Photoplayer"
+ },
+ {
+  "term": "Duo-Art",
+  "definition": "Aeolian's reproducing system.",
+  "section": "ghosts",
+  "source_url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
+ },
+ {
+  "term": "Frequency hopping",
+  "definition": "Changing radio frequency over and over so a signal can't be jammed.",
+  "section": "torpedo",
+  "source_url": "https://invention.si.edu/invention-stories/movie-star-some-player-pianos-and-torpedoes"
+ },
+ {
   "term": "Hand-played roll",
   "definition": "A roll cut from the marks made by a pianist at a marking piano.",
   "section": "rolls",
   "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
+ },
+ {
+  "term": "Jacquard loom",
+  "definition": "A loom that wove patterns from punched cards.",
+  "section": "before",
+  "source_url": "https://www.tandfonline.com/doi/full/10.1080/01411896.2024.2377823"
+ },
+ {
+  "term": "MIDI",
+  "definition": "A digital standard that stores notes as instructions, not sound.",
+  "section": "midi",
+  "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
  },
  {
   "term": "Marking piano",
@@ -72,34 +78,10 @@
   "source_url": "https://buffaloah.com/a/niag/1026/1026.html"
  },
  {
-  "term": "Word roll",
-  "definition": "A roll with lyrics printed along the edge.",
-  "section": "rolls",
-  "source_url": "https://en.wikipedia.org/wiki/Player_piano"
- },
- {
-  "term": "Reproducing piano",
-  "definition": "A player piano that also reproduces a pianist's loudness and pedaling.",
-  "section": "ghosts",
-  "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
- },
- {
-  "term": "Welte-Mignon",
-  "definition": "The first reproducing system, from Freiburg, Germany.",
-  "section": "ghosts",
-  "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
- },
- {
-  "term": "Ampico",
-  "definition": "An American reproducing system.",
-  "section": "ghosts",
-  "source_url": "https://archives.ismir.net/ismir2017/paper/000025.pdf"
- },
- {
-  "term": "Duo-Art",
-  "definition": "Aeolian's reproducing system.",
-  "section": "ghosts",
-  "source_url": "https://pianola.org/reproducing/reproducing_duo-art.cfm"
+  "term": "Metrostyle",
+  "definition": "A line printed on a roll to guide the tempo.",
+  "section": "selling",
+  "source_url": "https://www.pianola.org/journal/journal_vol21-22.cfm"
  },
  {
   "term": "Nickelodeon",
@@ -114,46 +96,82 @@
   "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
  },
  {
-  "term": "Compulsory license",
-  "definition": "A right to record a song for a fixed fee once it has been released with permission.",
-  "section": "court",
-  "source_url": "https://blogs.law.gwu.edu/mcir/?p=5658"
+  "term": "Overdubbing",
+  "definition": "Adding a second performance on top of the first.",
+  "section": "gershwin",
+  "source_url": "https://en.wikipedia.org/wiki/Gershwin_Plays_Gershwin:_The_Piano_Rolls"
  },
  {
-  "term": "MIDI",
-  "definition": "A digital standard that stores notes as instructions, not sound.",
-  "section": "midi",
+  "term": "Photoplayer",
+  "definition": "A player piano with sound effects, for silent movie theaters.",
+  "section": "photoplayer",
+  "source_url": "https://en.wikipedia.org/wiki/Photoplayer"
+ },
+ {
+  "term": "Piano player",
+  "definition": "A cabinet wheeled up to an ordinary piano to press its keys. Also called a push-up.",
+  "section": "pianola",
+  "source_url": "https://www.americanheritage.com/node/56067"
+ },
+ {
+  "term": "Piano roll",
+  "definition": "A long sheet of paper with holes for notes. Also the note grid in music software.",
+  "section": "rolls",
   "source_url": "https://midi.org/midi-historychapter-2-player-pianos-1850-1930"
  },
  {
-  "term": "Black MIDI",
-  "definition": "Music with so many notes that the screen turns solid black.",
-  "section": "midi",
-  "source_url": "https://midi.org/?p=120"
+  "term": "Pianola",
+  "definition": "Aeolian's brand name for its piano-playing cabinet, later used for any player piano.",
+  "section": "pianola",
+  "source_url": "https://www.americanheritage.com/node/56067"
  },
  {
-  "term": "Barrel piano",
-  "definition": "A piano played by pins on a turning cylinder.",
-  "section": "before",
-  "source_url": "https://www.classiccat.net/iv/pianola.info.php"
+  "term": "Player pianist",
+  "definition": "Somebody skilled at shaping a performance with the pedals and levers.",
+  "section": "air",
+  "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
  },
  {
-  "term": "Jacquard loom",
-  "definition": "A loom that wove patterns from punched cards.",
-  "section": "before",
-  "source_url": "https://www.tandfonline.com/doi/full/10.1080/01411896.2024.2377823"
+  "term": "Player piano",
+  "definition": "A piano with a built-in mechanism that plays from a punched paper roll.",
+  "section": "pianola",
+  "source_url": "https://www.americanheritage.com/day-player-piano"
  },
  {
-  "term": "Metrostyle",
-  "definition": "A line printed on a roll to guide the tempo.",
-  "section": "selling",
-  "source_url": "https://www.pianola.org/journal/journal_vol21-22.cfm"
+  "term": "Pneumatic",
+  "definition": "A small bellows that collapses to work a key.",
+  "section": "air",
+  "source_url": "https://en.wikipedia.org/wiki/Player_piano"
  },
  {
-  "term": "Themodist",
-  "definition": "A device that made chosen notes louder.",
-  "section": "selling",
-  "source_url": "https://mbsi.org/plaintextjournal/volume-66-no-6-november-december-2020/"
+  "term": "Re-performance",
+  "definition": "A new recording made by having a piano repeat an old one.",
+  "section": "zenph",
+  "source_url": "https://www.npr.org/transcripts/10439850"
+ },
+ {
+  "term": "Reproducing piano",
+  "definition": "A player piano that also reproduces a pianist's loudness and pedaling.",
+  "section": "ghosts",
+  "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
+ },
+ {
+  "term": "Residence organ",
+  "definition": "A pipe organ built into a private house, usually with a roll player.",
+  "section": "mansion",
+  "source_url": "https://voxhumanajournal.com/hummel2019.html"
+ },
+ {
+  "term": "Solenoid",
+  "definition": "A coil of wire that moves a rod when current runs through it.",
+  "section": "convert",
+  "source_url": "https://www.pianobuyer.com/post/buying-an-electronic-player-piano-system"
+ },
+ {
+  "term": "Spinet",
+  "definition": "A low, small upright piano.",
+  "section": "comeback",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/199901/1999.01.23.15.html"
  },
  {
   "term": "Stride piano",
@@ -162,15 +180,33 @@
   "source_url": "https://syncopatedtimes.com/speakeasies-to-symphonies-the-genius-of-james-p-johnson/"
  },
  {
-  "term": "Frequency hopping",
-  "definition": "Changing radio frequency over and over so a signal can't be jammed.",
-  "section": "torpedo",
-  "source_url": "https://invention.si.edu/invention-stories/movie-star-some-player-pianos-and-torpedoes"
+  "term": "Themodist",
+  "definition": "A device that made chosen notes louder.",
+  "section": "selling",
+  "source_url": "https://mbsi.org/plaintextjournal/volume-66-no-6-november-december-2020/"
  },
  {
-  "term": "Overdubbing",
-  "definition": "Adding a second performance on top of the first.",
-  "section": "gershwin",
-  "source_url": "https://en.wikipedia.org/wiki/Gershwin_Plays_Gershwin:_The_Piano_Rolls"
+  "term": "Tracker bar",
+  "definition": "The metal bar with one hole per note that the paper roll passes over.",
+  "section": "air",
+  "source_url": "https://en.wikipedia.org/wiki/Player_piano"
+ },
+ {
+  "term": "Tracking device",
+  "definition": "A mechanism that keeps the paper lined up with the tracker bar.",
+  "section": "air",
+  "source_url": "https://www.player-care.com/standard-tracker.html"
+ },
+ {
+  "term": "Welte-Mignon",
+  "definition": "The first reproducing system, from Freiburg, Germany.",
+  "section": "ghosts",
+  "source_url": "https://www.musikautomaten.admin.ch/mma/en/home/britannic-orgel/story-of-the-welte-company/the-world-of-the-piano.html"
+ },
+ {
+  "term": "Word roll",
+  "definition": "A roll with lyrics printed along the edge.",
+  "section": "rolls",
+  "source_url": "https://en.wikipedia.org/wiki/Player_piano"
  }
 ]

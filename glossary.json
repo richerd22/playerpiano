@@ -36,6 +36,12 @@
   "source_url": "https://blogs.law.gwu.edu/mcir/?p=5658"
  },
  {
+  "term": "Cow-tail",
+  "definition": "A cord on a photoplayer that set off a sound effect.",
+  "section": "photoplayer",
+  "source_url": "https://en.wikipedia.org/wiki/Photoplayer"
+ },
+ {
   "term": "Duo-Art",
   "definition": "Aeolian's reproducing system.",
   "section": "ghosts",
@@ -96,6 +102,12 @@
   "source_url": "https://en.wikipedia.org/wiki/Gershwin_Plays_Gershwin:_The_Piano_Rolls"
  },
  {
+  "term": "Photoplayer",
+  "definition": "A player piano with sound effects, for silent movie theaters.",
+  "section": "photoplayer",
+  "source_url": "https://en.wikipedia.org/wiki/Photoplayer"
+ },
+ {
   "term": "Piano player",
   "definition": "A cabinet wheeled up to an ordinary piano to press its keys. Also called a push-up.",
   "section": "pianola",
@@ -132,10 +144,34 @@
   "source_url": "https://en.wikipedia.org/wiki/Player_piano"
  },
  {
+  "term": "Re-performance",
+  "definition": "A new recording made by having a piano repeat an old one.",
+  "section": "zenph",
+  "source_url": "https://www.npr.org/transcripts/10439850"
+ },
+ {
   "term": "Reproducing piano",
   "definition": "A player piano that also reproduces a pianist's loudness and pedaling.",
   "section": "ghosts",
   "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
+ },
+ {
+  "term": "Residence organ",
+  "definition": "A pipe organ built into a private house, usually with a roll player.",
+  "section": "mansion",
+  "source_url": "https://voxhumanajournal.com/hummel2019.html"
+ },
+ {
+  "term": "Solenoid",
+  "definition": "A coil of wire that moves a rod when current runs through it.",
+  "section": "convert",
+  "source_url": "https://www.pianobuyer.com/post/buying-an-electronic-player-piano-system"
+ },
+ {
+  "term": "Spinet",
+  "definition": "A low, small upright piano.",
+  "section": "comeback",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/199901/1999.01.23.15.html"
  },
  {
   "term": "Stride piano",

@@ -60,7 +60,19 @@
   "fiction": "Why is there a player piano in Westworld? Vonnegut and after",
   "spirio": "Steinway Spirio: what it is, and how it compares with old rolls",
   "women": "Who player pianos were for: women, men and the advertisements",
-  "rach": "Rachmaninoff's piano rolls: 35 of them, and how accurate they are"
+  "rach": "Rachmaninoff's piano rolls: 35 of them, and how accurate they are",
+  "western": "Did Old West saloons have player pianos? The Western myth",
+  "photoplayer": "What was a photoplayer? The Fotoplayer and silent film sound",
+  "mansion": "Residence pipe organs that played themselves, in mansions",
+  "boogie": "Jimmy Blythe, boogie-woogie and the coin piano blues rolls",
+  "names": "Pauline Alpert, Edythe Baker and the invented roll artists",
+  "words": "Piano rolls in Italian, Polish, Yiddish and Lithuanian",
+  "world": "Piano rolls around the world: Rollos Victoria and Mastertouch",
+  "smash": "What happened to old player pianos: gutted, cut down, smashed",
+  "comeback": "1950s and 1960s player pianos: the Hardman Duo and the Pianola",
+  "convert": "Can you turn a piano into a player piano? Kits, explained",
+  "attic": "What to do with old piano rolls: worth, care and scanning",
+  "zenph": "Zenph and Glenn Gould: how a piano re-performed a 1955 record"
  },
  "noticed": [
   [
@@ -154,6 +166,30 @@
   [
    "Rachmaninoff playing, with no hiss",
    "/rach/#did-rachmaninoff-record-piano-rolls"
+  ],
+  [
+   "There was one in the saloon in every Western",
+   "/western/#did-old-west-saloons-have-player-pianos"
+  ],
+  [
+   "He pulled a cord and it made a gunshot",
+   "/photoplayer/#how-did-one-person-work-it"
+  ],
+  [
+   "The words on the roll are in Polish",
+   "/words/#were-there-piano-rolls-in-other-languages"
+  ],
+  [
+   "Ours is small, and it was in the basement",
+   "/comeback/#what-was-different-about-it"
+  ],
+  [
+   "I want my own piano to do that",
+   "/convert/#can-any-piano-be-turned-into-a-player-piano"
+  ],
+  [
+   "The mansion had an organ up the stairs",
+   "/mansion/#what-was-a-residence-organ"
   ]
  ],
  "aliases": {
@@ -188,6 +224,18 @@
   "who-was-the-player-piano-for": "women wife housewife advertising ads gender",
   "do-they-still-make-player-pianos": "disklavier yamaha modern new",
   "why-did-player-pianos-disappear": "radio killed phonograph",
-  "who-was-j-lawrence-cook": "fats waller fake arranger"
+  "who-was-j-lawrence-cook": "fats waller fake arranger",
+  "did-old-west-saloons-have-player-pianos": "western cowboy movie wild west",
+  "what-was-a-photoplayer": "fotoplayer silent movie sound effects",
+  "what-are-old-piano-rolls-worth": "value sell piano rolls price",
+  "can-any-piano-be-turned-into-a-player-piano": "convert retrofit kit install pianodisc qrs pnomation self playing",
+  "what-was-a-residence-organ": "aeolian organ mansion pipe organ carnegie frick",
+  "who-was-jimmy-blythe": "boogie woogie blues piano roll",
+  "were-there-piano-rolls-in-other-languages": "italian polish yiddish greek lithuanian foreign",
+  "what-was-zenph": "glenn gould goldberg re-performance",
+  "when-did-they-start-making-player-pianos-again": "hardman duo 1950s 1960s spinet pianola",
+  "can-you-turn-a-piano-roll-into-a-computer-file": "scan digitize midi",
+  "did-people-really-smash-pianos-for-fun": "piano smashing contest",
+  "who-made-piano-rolls-in-australia": "mastertouch sydney"
  }
 }

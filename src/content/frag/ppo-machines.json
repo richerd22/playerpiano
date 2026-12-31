@@ -32,6 +32,14 @@
   "source_url": "https://pianola.org/factsheets/votey.cfm"
  },
  {
+  "name": "Aeolian residence organ",
+  "year": "1895",
+  "kind": "Pipe organ",
+  "place": "United States",
+  "detail": "Ran on 116-note rolls in the houses of the very rich.",
+  "source_url": "https://voxhumanajournal.com/hummel2019.html"
+ },
+ {
   "name": "Orchestrelle",
   "year": "1897",
   "kind": "Reed organ",
@@ -128,6 +136,14 @@
   "source_url": "https://exhibits.library.illinois.edu/s/MPAL/page/player-piano-rolls"
  },
  {
+  "name": "American Fotoplayer",
+  "year": "1912",
+  "kind": "Photoplayer",
+  "place": "United States",
+  "detail": "A player piano with pipes, drums and sirens for silent films.",
+  "source_url": "https://en.wikipedia.org/wiki/American_Fotoplayer"
+ },
+ {
   "name": "Duo-Art",
   "year": "1914",
   "kind": "Reproducing",
@@ -144,6 +160,14 @@
   "source_url": "https://www.americanheritage.com/day-player-piano"
  },
  {
+  "name": "Hardman Duo",
+  "year": "1957",
+  "kind": "Player piano",
+  "place": "United States",
+  "detail": "The first of the postwar comeback.",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/201206/2012.06.27.07.html"
+ },
+ {
   "name": "Disklavier",
   "year": "1987",
   "kind": "Digital",
@@ -152,12 +176,12 @@
   "source_url": "https://en.wikipedia.org/wiki/Disklavier"
  },
  {
-  "name": "Pianolatron",
-  "year": "2026",
-  "kind": "Software",
+  "name": "QRS conversion kit",
+  "year": "1989",
+  "kind": "Digital",
   "place": "United States",
-  "detail": "Stanford's app for playing scanned rolls in a browser.",
-  "source_url": "https://library.stanford.edu/news/piano-rolls-bridging-technology-and-musical-expression"
+  "detail": "Fits an ordinary piano with electromagnets.",
+  "source_url": "https://ww1.namm.org/node/46265"
  },
  {
   "name": "Steinway Spirio",
@@ -166,5 +190,13 @@
   "place": "United States",
   "detail": "Plays from a library of performances. A recording version followed in 2019.",
   "source_url": "https://www.steinway.com/news/press-releases/steinway-sons-announces-steinway-spirio-a-new-high-resolution-player-piano-system"
+ },
+ {
+  "name": "Pianolatron",
+  "year": "2026",
+  "kind": "Software",
+  "place": "United States",
+  "detail": "Stanford's app for playing scanned rolls in a browser.",
+  "source_url": "https://library.stanford.edu/news/piano-rolls-bridging-technology-and-musical-expression"
  }
 ]

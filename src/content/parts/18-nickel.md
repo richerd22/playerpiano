@@ -8,6 +8,8 @@ A player piano for a public room. It was electric, it took a nickel, and it need
 
 Makers kept adding things: a mandolin effect, drums, organ pipes, even a real violin.[^ppo-ah] The elaborate ones are often called [orchestrions](/violin/).
 
+Some of them had [blues and boogie-woogie](/boogie/) on the roll.
+
 They did well up to Prohibition and dropped away in the late 1920s.[^ppo-ah] The next thing in the corner was [the jukebox](https://jukebox.cold.fyi/route/#who-owns-the-jukebox-in-a-bar).
 
 ### What does a player piano have to do with flight simulators?
